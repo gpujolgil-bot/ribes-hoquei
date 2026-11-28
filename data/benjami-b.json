@@ -1,6 +1,6 @@
 {
 "id": "benjami-b",
-"updated": "2026-11-28T15:53:13+00:00",
+"updated": "2026-11-28T22:17:08+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/benjami-plata-barcelona-2026-2027/grup/bcn-benjami-plata-5/results/",
 "matches": [
 {
@@ -535,8 +535,8 @@
 "id": "match-3b02139ca7ba90cd",
 "j": 10,
 "date": "2026-11-28",
-"time": "17:00",
-"status": "sched",
+"time": null,
+"status": "live",
 "home": "HC MONTBUI",
 "away": "CLUB PATI TORRELLES",
 "hg": null,

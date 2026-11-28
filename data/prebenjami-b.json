@@ -1,6 +1,6 @@
 {
 "id": "prebenjami-b",
-"updated": "2026-11-28T15:53:10+00:00",
+"updated": "2026-11-28T22:17:06+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/prebenjami-plata-barcelona-2026-2027/grup/bcn-prebenjami-plata-4/results/",
 "matches": [
 {
@@ -510,6 +510,17 @@
 "ag": 4
 },
 {
+"id": "match-317f20f7749c993c",
+"j": 10,
+"date": "2026-11-28",
+"time": null,
+"status": "live",
+"home": "CLUB HOQUEI PRAT",
+"away": "CP CORBERA",
+"hg": null,
+"ag": null
+},
+{
 "id": "match-ba95f67f54913259",
 "j": 10,
 "date": "2026-11-28",
@@ -539,17 +550,6 @@
 "status": "live",
 "home": "CP VILANOVA A",
 "away": "HC MONTBUI",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-317f20f7749c993c",
-"j": 10,
-"date": "2026-11-28",
-"time": "17:15",
-"status": "sched",
-"home": "CLUB HOQUEI PRAT",
-"away": "CP CORBERA",
 "hg": null,
 "ag": null
 },

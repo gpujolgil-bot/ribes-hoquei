@@ -1,6 +1,6 @@
 {
 "id": "fem13",
-"updated": "2026-11-28T15:53:16+00:00",
+"updated": "2026-11-28T22:17:11+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/fem-13-plata-2026-2027/results/",
 "matches": [
 {
@@ -818,6 +818,17 @@
 "ag": null
 },
 {
+"id": "match-96fec664e3a7b6f0",
+"j": 10,
+"date": "2026-11-28",
+"time": null,
+"status": "live",
+"home": "CLUB PATI VILAFRANCA AKO",
+"away": "HCSENTMENAT",
+"hg": null,
+"ag": null
+},
+{
 "id": "match-dab3c0435b9220d7",
 "j": 10,
 "date": "2026-11-28",
@@ -825,17 +836,6 @@
 "status": "live",
 "home": "VICIO PHC SANT CUGAT",
 "away": "FITONATUR IGUALADA FEMENÍ HCP",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-96fec664e3a7b6f0",
-"j": 10,
-"date": "2026-11-28",
-"time": "17:15",
-"status": "sched",
-"home": "CLUB PATI VILAFRANCA AKO",
-"away": "HCSENTMENAT",
 "hg": null,
 "ag": null
 },
