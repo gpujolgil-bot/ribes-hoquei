@@ -1,6 +1,6 @@
 {
 "id": "tercera-b",
-"updated": "2026-11-29T15:55:39+00:00",
+"updated": "2026-11-29T22:22:16+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/tercera-catalana-masculina-2026-2027/grup/3a-catalana-grup-e/results/",
 "matches": [
 {
@@ -576,24 +576,24 @@
 "ag": null
 },
 {
-"id": "match-1ebf1139fa2c6edc",
+"id": "match-a50019071f07be38",
 "j": 9,
 "date": "2026-11-29",
-"time": "18:00",
-"status": "sched",
-"home": "JOIERIA MONER SANT RAMON B",
-"away": "CP MASQUEFA",
+"time": null,
+"status": "live",
+"home": "CH JUNEDA B",
+"away": "IGUALADA HC B",
 "hg": null,
 "ag": null
 },
 {
-"id": "match-a50019071f07be38",
+"id": "match-1ebf1139fa2c6edc",
 "j": 9,
 "date": "2026-11-29",
-"time": "18:30",
-"status": "sched",
-"home": "CH JUNEDA B",
-"away": "IGUALADA HC B",
+"time": null,
+"status": "live",
+"home": "JOIERIA MONER SANT RAMON B",
+"away": "CP MASQUEFA",
 "hg": null,
 "ag": null
 },
@@ -601,8 +601,8 @@
 "id": "match-ffab18068e707be3",
 "j": 9,
 "date": "2026-11-29",
-"time": "19:00",
-"status": "sched",
+"time": null,
+"status": "live",
 "home": "PONS LLEIDA A",
 "away": "CE NOIA FREIXENET",
 "hg": null,

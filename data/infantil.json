@@ -1,6 +1,6 @@
 {
 "id": "infantil",
-"updated": "2026-11-29T15:55:35+00:00",
+"updated": "2026-11-29T22:22:12+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/infantil-plata-2026-2027/grup/infantil-plata-6/results/",
 "matches": [
 {
@@ -777,8 +777,8 @@
 "id": "match-a4b42d89c937eeb3",
 "j": 10,
 "date": "2026-11-29",
-"time": "18:30",
-"status": "sched",
+"time": null,
+"status": "live",
 "home": "RIBES CP",
 "away": "HC VALLS FM LOGISTIC",
 "hg": null,
