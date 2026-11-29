@@ -1,6 +1,6 @@
 {
 "id": "prebenjami-b",
-"updated": "2026-11-28T22:17:06+00:00",
+"updated": "2026-11-29T15:55:30+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/prebenjami-plata-barcelona-2026-2027/grup/bcn-prebenjami-plata-4/results/",
 "matches": [
 {
@@ -510,13 +510,13 @@
 "ag": 4
 },
 {
-"id": "match-317f20f7749c993c",
+"id": "match-f54249dd8d8dc9be",
 "j": 10,
 "date": "2026-11-28",
-"time": null,
-"status": "live",
-"home": "CLUB HOQUEI PRAT",
-"away": "CP CORBERA",
+"time": "10:00",
+"status": "sched",
+"home": "CP RIUDEBITLLES B",
+"away": "HF SANT JOSEP SANT SADURNÍ D",
 "hg": null,
 "ag": null
 },
@@ -524,21 +524,10 @@
 "id": "match-ba95f67f54913259",
 "j": 10,
 "date": "2026-11-28",
-"time": null,
-"status": "live",
+"time": "10:15",
+"status": "sched",
 "home": "CP MONTESQUIU",
 "away": "INNOAESTHETICS HC SANT JUST A",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-f54249dd8d8dc9be",
-"j": 10,
-"date": "2026-11-28",
-"time": null,
-"status": "live",
-"home": "CP RIUDEBITLLES B",
-"away": "HF SANT JOSEP SANT SADURNÍ D",
 "hg": null,
 "ag": null
 },
@@ -546,10 +535,21 @@
 "id": "match-a7badba9c17b24d0",
 "j": 10,
 "date": "2026-11-28",
-"time": null,
-"status": "live",
+"time": "10:15",
+"status": "sched",
 "home": "CP VILANOVA A",
 "away": "HC MONTBUI",
+"hg": null,
+"ag": null
+},
+{
+"id": "match-317f20f7749c993c",
+"j": 10,
+"date": "2026-11-28",
+"time": "17:15",
+"status": "sched",
+"home": "CLUB HOQUEI PRAT",
+"away": "CP CORBERA",
 "hg": null,
 "ag": null
 },
@@ -557,8 +557,8 @@
 "id": "match-6a663bdb4e1fbfbd",
 "j": 10,
 "date": "2026-11-29",
-"time": "11:15",
-"status": "sched",
+"time": null,
+"status": "live",
 "home": "RIBES CP B",
 "away": "CP SUBUR SITGES",
 "hg": null,

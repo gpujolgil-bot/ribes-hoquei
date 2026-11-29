@@ -1,6 +1,6 @@
 {
 "id": "benjami-a",
-"updated": "2026-11-28T15:53:11+00:00",
+"updated": "2026-11-29T15:55:31+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/benjami-or-barcelona-2026-2027/grup/bcn-benjami-or-5/results/",
 "matches": [
 {
@@ -304,21 +304,10 @@
 "id": "match-bc9e9db16498314e",
 "j": 10,
 "date": "2026-11-28",
-"time": null,
-"status": "live",
+"time": "15:30",
+"status": "sched",
 "home": "CLUB HOQUEI VILASSAR",
 "away": "CLUB PATÍ VOLTREGÀ B",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-e760586744924146",
-"j": 10,
-"date": "2026-11-29",
-"time": "10:00",
-"status": "sched",
-"home": "SANT CELONI",
-"away": "CE NOIA FREIXENET",
 "hg": null,
 "ag": null
 },
@@ -326,10 +315,21 @@
 "id": "match-8fbc0e53b1d0c2e4",
 "j": 10,
 "date": "2026-11-29",
-"time": "16:15",
-"status": "sched",
+"time": null,
+"status": "live",
 "home": "IGUALADA HC C",
 "away": "RIBES CP A A",
+"hg": null,
+"ag": null
+},
+{
+"id": "match-e760586744924146",
+"j": 10,
+"date": "2026-11-29",
+"time": null,
+"status": "live",
+"home": "SANT CELONI",
+"away": "CE NOIA FREIXENET",
 "hg": null,
 "ag": null
 },

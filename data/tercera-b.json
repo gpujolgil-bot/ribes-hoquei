@@ -1,6 +1,6 @@
 {
 "id": "tercera-b",
-"updated": "2026-11-28T15:53:18+00:00",
+"updated": "2026-11-29T15:55:39+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/tercera-catalana-masculina-2026-2027/grup/3a-catalana-grup-e/results/",
 "matches": [
 {
@@ -568,8 +568,8 @@
 "id": "match-9f36164b3aacbdb7",
 "j": 9,
 "date": "2026-11-28",
-"time": null,
-"status": "live",
+"time": "15:45",
+"status": "sched",
 "home": "CLUB PATÍ MONJOS B",
 "away": "RIBES CP B B",
 "hg": null,
