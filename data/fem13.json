@@ -1,6 +1,6 @@
 {
 "id": "fem13",
-"updated": "2026-11-29T15:55:37+00:00",
+"updated": "2026-11-30T03:06:02+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/fem-13-plata-2026-2027/results/",
 "matches": [
 {
@@ -840,22 +840,11 @@
 "ag": null
 },
 {
-"id": "match-1c2fb499c08c528a",
-"j": 10,
-"date": "2026-11-29",
-"time": null,
-"status": "live",
-"home": "AUTO VIGATANA PATÍ VIC",
-"away": "CH MATARÓ",
-"hg": null,
-"ag": null
-},
-{
 "id": "match-460be1cd404b13c8",
 "j": 10,
 "date": "2026-11-29",
-"time": null,
-"status": "live",
+"time": "10:00",
+"status": "sched",
 "home": "CLUB HOQUEI MOLINS DE REI",
 "away": "RIBES CP",
 "hg": null,
@@ -865,21 +854,10 @@
 "id": "match-acbb8139f235287b",
 "j": 10,
 "date": "2026-11-29",
-"time": null,
-"status": "live",
+"time": "10:00",
+"status": "sched",
 "home": "CLUB PATI TORRELLES",
 "away": "CP CALDES",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-4dc7c8b05af1277c",
-"j": 10,
-"date": "2026-11-29",
-"time": null,
-"status": "live",
-"home": "CP MASQUEFA",
-"away": "CP CONGRÉS",
 "hg": null,
 "ag": null
 },
@@ -887,10 +865,32 @@
 "id": "match-ba84f21b42a2d3e8",
 "j": 10,
 "date": "2026-11-29",
-"time": null,
-"status": "live",
+"time": "15:00",
+"status": "sched",
 "home": "CP RIUDOMS",
 "away": "FUTBOL CLUB MARTINENC",
+"hg": null,
+"ag": null
+},
+{
+"id": "match-4dc7c8b05af1277c",
+"j": 10,
+"date": "2026-11-29",
+"time": "16:00",
+"status": "sched",
+"home": "CP MASQUEFA",
+"away": "CP CONGRÉS",
+"hg": null,
+"ag": null
+},
+{
+"id": "match-1c2fb499c08c528a",
+"j": 10,
+"date": "2026-11-29",
+"time": "16:45",
+"status": "sched",
+"home": "AUTO VIGATANA PATÍ VIC",
+"away": "CH MATARÓ",
 "hg": null,
 "ag": null
 },

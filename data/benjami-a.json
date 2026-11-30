@@ -1,6 +1,6 @@
 {
 "id": "benjami-a",
-"updated": "2026-11-29T15:55:31+00:00",
+"updated": "2026-11-30T03:05:58+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/benjami-or-barcelona-2026-2027/grup/bcn-benjami-or-5/results/",
 "matches": [
 {
@@ -312,24 +312,24 @@
 "ag": null
 },
 {
-"id": "match-8fbc0e53b1d0c2e4",
+"id": "match-e760586744924146",
 "j": 10,
 "date": "2026-11-29",
-"time": null,
-"status": "live",
-"home": "IGUALADA HC C",
-"away": "RIBES CP A A",
+"time": "10:00",
+"status": "sched",
+"home": "SANT CELONI",
+"away": "CE NOIA FREIXENET",
 "hg": null,
 "ag": null
 },
 {
-"id": "match-e760586744924146",
+"id": "match-8fbc0e53b1d0c2e4",
 "j": 10,
 "date": "2026-11-29",
-"time": null,
-"status": "live",
-"home": "SANT CELONI",
-"away": "CE NOIA FREIXENET",
+"time": "16:15",
+"status": "sched",
+"home": "IGUALADA HC C",
+"away": "RIBES CP A A",
 "hg": null,
 "ag": null
 },

@@ -1,6 +1,6 @@
 {
 "id": "prebenjami-a",
-"updated": "2026-11-29T15:55:29+00:00",
+"updated": "2026-11-30T03:05:55+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/prebenjami-plata-barcelona-2026-2027/grup/bcn-prebenjami-plata-2/results/",
 "matches": [
 {
@@ -631,24 +631,24 @@
 "ag": null
 },
 {
-"id": "match-6b963cba63b39b25",
+"id": "match-08f3d17cc16a7e59",
 "j": 10,
 "date": "2026-11-29",
-"time": null,
-"status": "live",
-"home": "MOLLET HC A",
-"away": "HF SANT JOSEP SANT SADURNÍ C",
+"time": "12:30",
+"status": "sched",
+"home": "RIBES CP A",
+"away": "CH RIPOLLET B",
 "hg": null,
 "ag": null
 },
 {
-"id": "match-08f3d17cc16a7e59",
+"id": "match-6b963cba63b39b25",
 "j": 10,
 "date": "2026-11-29",
-"time": null,
-"status": "live",
-"home": "RIBES CP A",
-"away": "CH RIPOLLET B",
+"time": "14:00",
+"status": "sched",
+"home": "MOLLET HC A",
+"away": "HF SANT JOSEP SANT SADURNÍ C",
 "hg": null,
 "ag": null
 },

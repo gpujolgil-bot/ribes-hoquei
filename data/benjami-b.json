@@ -1,6 +1,6 @@
 {
 "id": "benjami-b",
-"updated": "2026-11-29T15:55:33+00:00",
+"updated": "2026-11-30T03:05:59+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/benjami-plata-barcelona-2026-2027/grup/bcn-benjami-plata-5/results/",
 "matches": [
 {
@@ -543,24 +543,24 @@
 "ag": null
 },
 {
-"id": "match-b80d6f526644af21",
+"id": "match-02ebc67324abfc03",
 "j": 10,
 "date": "2026-11-29",
-"time": null,
-"status": "live",
-"home": "CLUB PATÍ VILAFRANCA AKO B B",
-"away": "RIBES CP B B",
+"time": "11:15",
+"status": "sched",
+"home": "CP VILANOVA A",
+"away": "CP MASQUEFA B",
 "hg": null,
 "ag": null
 },
 {
-"id": "match-02ebc67324abfc03",
+"id": "match-b80d6f526644af21",
 "j": 10,
 "date": "2026-11-29",
-"time": null,
-"status": "live",
-"home": "CP VILANOVA A",
-"away": "CP MASQUEFA B",
+"time": "12:30",
+"status": "sched",
+"home": "CLUB PATÍ VILAFRANCA AKO B B",
+"away": "RIBES CP B B",
 "hg": null,
 "ag": null
 },
