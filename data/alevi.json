@@ -1,6 +1,6 @@
 {
 "id": "alevi",
-"updated": "2026-11-30T03:06:00+00:00",
+"updated": "2026-12-03T15:53:39+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/alevi-plata-2026-2027/grup/alevi-plata-2/results/",
 "matches": [
 {
@@ -598,70 +598,70 @@
 "ag": 6
 },
 {
-"id": "match-6d83608e56ccdd86",
-"j": 10,
-"date": "2026-11-28",
-"time": "10:00",
-"status": "sched",
-"home": "HCPIERA B",
-"away": "IGUALADA HC D",
-"hg": null,
-"ag": null
-},
-{
 "id": "match-6f853d3abdf31948",
 "j": 10,
 "date": "2026-11-28",
-"time": "11:30",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "CLUB PATI CALAFELL D",
 "away": "CLUB PATI CUBELLES B B",
-"hg": null,
-"ag": null
+"hg": 11,
+"ag": 2
 },
 {
 "id": "match-e412fde49615d9c3",
 "j": 10,
 "date": "2026-11-28",
-"time": "12:30",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "CP RIUDEBITLLES B",
 "away": "CEH OLÍMPIC REUS A",
-"hg": null,
-"ag": null
+"hg": 6,
+"ag": 4
 },
 {
 "id": "match-888aa4d961d17e2d",
 "j": 10,
 "date": "2026-11-28",
-"time": "16:45",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "HC VALLS FM LOGISTIC B",
 "away": "CP SUBUR SITGES",
-"hg": null,
-"ag": null
+"hg": 0,
+"ag": 6
+},
+{
+"id": "match-6d83608e56ccdd86",
+"j": 10,
+"date": "2026-11-28",
+"time": null,
+"status": "ft",
+"home": "HCPIERA B",
+"away": "IGUALADA HC D",
+"hg": 4,
+"ag": 6
 },
 {
 "id": "match-8dbe43af8deaf67e",
 "j": 10,
 "date": "2026-11-29",
-"time": "16:00",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "CHP MCDONALD'S AMPOSTA B",
 "away": "CLUB HOQUEI VILA-SECA C",
-"hg": null,
-"ag": null
+"hg": 1,
+"ag": 8
 },
 {
 "id": "match-9d04f2fe82b733be",
 "j": 10,
 "date": "2026-11-29",
-"time": "16:00",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "RIBES CP",
 "away": "CLUB PATÍ VILAFRANCA AKO B B",
-"hg": null,
-"ag": null
+"hg": 5,
+"ag": 8
 },
 {
 "id": "match-c86db55c360f196f",
@@ -821,7 +821,7 @@
 "id": "match-2a3acd70c7b5bfd3",
 "j": 13,
 "date": "2027-01-09",
-"time": "15:30",
+"time": "16:00",
 "status": "sched",
 "home": "HC VALLS FM LOGISTIC B",
 "away": "CP RIUDEBITLLES B",

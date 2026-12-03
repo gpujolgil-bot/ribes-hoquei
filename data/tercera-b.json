@@ -1,6 +1,6 @@
 {
 "id": "tercera-b",
-"updated": "2026-11-30T03:06:05+00:00",
+"updated": "2026-12-03T15:53:44+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/tercera-catalana-masculina-2026-2027/grup/3a-catalana-grup-e/results/",
 "matches": [
 {
@@ -568,45 +568,45 @@
 "id": "match-9f36164b3aacbdb7",
 "j": 9,
 "date": "2026-11-28",
-"time": "15:45",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "CLUB PATÍ MONJOS B",
 "away": "RIBES CP B B",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-1ebf1139fa2c6edc",
-"j": 9,
-"date": "2026-11-29",
-"time": "18:00",
-"status": "sched",
-"home": "JOIERIA MONER SANT RAMON B",
-"away": "CP MASQUEFA",
-"hg": null,
-"ag": null
+"hg": 12,
+"ag": 3
 },
 {
 "id": "match-a50019071f07be38",
 "j": 9,
 "date": "2026-11-29",
-"time": "18:30",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "CH JUNEDA B",
 "away": "IGUALADA HC B",
-"hg": null,
-"ag": null
+"hg": 3,
+"ag": 7
+},
+{
+"id": "match-1ebf1139fa2c6edc",
+"j": 9,
+"date": "2026-11-29",
+"time": null,
+"status": "ft",
+"home": "JOIERIA MONER SANT RAMON B",
+"away": "CP MASQUEFA",
+"hg": 3,
+"ag": 3
 },
 {
 "id": "match-ffab18068e707be3",
 "j": 9,
 "date": "2026-11-29",
-"time": "19:00",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "PONS LLEIDA A",
 "away": "CE NOIA FREIXENET",
-"hg": null,
-"ag": null
+"hg": 4,
+"ag": 2
 },
 {
 "id": "match-31d5a778bcbad101",
@@ -763,17 +763,6 @@
 "ag": null
 },
 {
-"id": "match-52d0ba92f9c52a77",
-"j": 12,
-"date": "2027-01-08",
-"time": "21:55",
-"status": "sched",
-"home": "CP MASQUEFA",
-"away": "CH JUNEDA B",
-"hg": null,
-"ag": null
-},
-{
 "id": "match-44631387f077242b",
 "j": 12,
 "date": "2027-01-09",
@@ -792,6 +781,17 @@
 "status": "sched",
 "home": "CLUB PATI CALAFELL",
 "away": "CLUB PATÍ MONJOS B",
+"hg": null,
+"ag": null
+},
+{
+"id": "match-52d0ba92f9c52a77",
+"j": 12,
+"date": "2027-01-10",
+"time": "12:15",
+"status": "sched",
+"home": "CP MASQUEFA",
+"away": "CH JUNEDA B",
 "hg": null,
 "ag": null
 },
@@ -865,7 +865,7 @@
 "id": "match-99fdbf74a9d8da60",
 "j": 13,
 "date": "2027-01-17",
-"time": "18:45",
+"time": "17:30",
 "status": "sched",
 "home": "RIBES CP B B",
 "away": "IGUALADA HC B",
@@ -920,7 +920,7 @@
 "id": "match-950e138ac46411e8",
 "j": 14,
 "date": "2027-01-24",
-"time": "12:30",
+"time": "12:15",
 "status": "sched",
 "home": "RIBES CP B B",
 "away": "CE NOIA FREIXENET",

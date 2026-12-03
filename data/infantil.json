@@ -1,6 +1,6 @@
 {
 "id": "infantil",
-"updated": "2026-11-30T03:06:01+00:00",
+"updated": "2026-12-03T15:53:41+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/infantil-plata-2026-2027/grup/infantil-plata-6/results/",
 "matches": [
 {
@@ -708,81 +708,81 @@
 "ag": 6
 },
 {
-"id": "match-c62f23794c89d7ce",
-"j": 10,
-"date": "2026-11-28",
-"time": "12:45",
-"status": "sched",
-"home": "CP SUBUR SITGES B",
-"away": "CE NOIA FREIXENET C",
-"hg": null,
-"ag": null
-},
-{
 "id": "match-8da2511ef5eca4ee",
 "j": 10,
 "date": "2026-11-28",
-"time": "15:30",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "CAMBRILS CH",
 "away": "HOQUEI CLUB ALPICAT D",
-"hg": null,
-"ag": null
+"hg": 12,
+"ag": 1
 },
 {
 "id": "match-d91d9bb4e868f239",
 "j": 10,
 "date": "2026-11-28",
-"time": "16:30",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "CLUB PATI CALAFELL B",
 "away": "CLUB PATI CUBELLES B B",
-"hg": null,
-"ag": null
+"hg": 8,
+"ag": 2
+},
+{
+"id": "match-c62f23794c89d7ce",
+"j": 10,
+"date": "2026-11-28",
+"time": null,
+"status": "ft",
+"home": "CP SUBUR SITGES B",
+"away": "CE NOIA FREIXENET C",
+"hg": 3,
+"ag": 2
 },
 {
 "id": "match-99d6a5c9c7c44c40",
 "j": 10,
 "date": "2026-11-29",
-"time": "10:00",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "CLUB HOQUEI MONTBLANC",
 "away": "CLUB PATÍ MONJOS",
-"hg": null,
-"ag": null
+"hg": 3,
+"ag": 2
 },
 {
 "id": "match-9616685c3d99654b",
 "j": 10,
 "date": "2026-11-29",
-"time": "15:00",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "CLUB HOQUEI VILA-SECA B",
 "away": "CLUB HOQUEI MOLLERUSSA A",
-"hg": null,
-"ag": null
+"hg": 1,
+"ag": 5
 },
 {
 "id": "match-3a41e8373f09f302",
 "j": 10,
 "date": "2026-11-29",
-"time": "16:30",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "PONS LLEIDA C",
 "away": "HOQUEI CASAL ESPLUGA",
-"hg": null,
-"ag": null
+"hg": 2,
+"ag": 6
 },
 {
 "id": "match-a4b42d89c937eeb3",
 "j": 10,
 "date": "2026-11-29",
-"time": "18:30",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "RIBES CP",
 "away": "HC VALLS FM LOGISTIC",
-"hg": null,
-"ag": null
+"hg": 6,
+"ag": 2
 },
 {
 "id": "match-4dfdd7f79b8579fd",
@@ -939,6 +939,17 @@
 "ag": null
 },
 {
+"id": "match-0dd23d690c2f7e36",
+"j": 13,
+"date": "2027-01-09",
+"time": "10:00",
+"status": "sched",
+"home": "HOQUEI CASAL ESPLUGA",
+"away": "CLUB PATI CALAFELL B",
+"hg": null,
+"ag": null
+},
+{
 "id": "match-923a976df6fd5f20",
 "j": 13,
 "date": "2027-01-09",
@@ -950,13 +961,13 @@
 "ag": null
 },
 {
-"id": "match-0dd23d690c2f7e36",
+"id": "match-dc0ae226701b6d65",
 "j": 13,
 "date": "2027-01-09",
-"time": "17:30",
+"time": "17:15",
 "status": "sched",
-"home": "HOQUEI CASAL ESPLUGA",
-"away": "CLUB PATI CALAFELL B",
+"home": "HC VALLS FM LOGISTIC",
+"away": "CLUB HOQUEI MONTBLANC",
 "hg": null,
 "ag": null
 },
@@ -968,17 +979,6 @@
 "status": "sched",
 "home": "CAMBRILS CH",
 "away": "CP SUBUR SITGES B",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-dc0ae226701b6d65",
-"j": 13,
-"date": "2027-01-09",
-"time": "18:00",
-"status": "sched",
-"home": "HC VALLS FM LOGISTIC",
-"away": "CLUB HOQUEI MONTBLANC",
 "hg": null,
 "ag": null
 },
