@@ -1,6 +1,6 @@
 {
 "id": "fem13",
-"updated": "2026-12-03T15:53:42+00:00",
+"updated": "2026-12-04T10:16:15+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/fem-13-plata-2026-2027/results/",
 "matches": [
 {
@@ -909,12 +909,12 @@
 "id": "match-05fad6da4d60fa57",
 "j": 11,
 "date": "2026-12-03",
-"time": "20:15",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "RIBES CP",
 "away": "CP MASQUEFA",
-"hg": null,
-"ag": null
+"hg": 3,
+"ag": 2
 },
 {
 "id": "match-c7268836a562c00e",
@@ -986,7 +986,7 @@
 "id": "match-f15618794081bf16",
 "j": 12,
 "date": "2026-12-12",
-"time": "10:45",
+"time": "12:00",
 "status": "sched",
 "home": "VICIO PHC SANT CUGAT",
 "away": "FUTBOL CLUB MARTINENC",
@@ -1115,17 +1115,6 @@
 "ag": null
 },
 {
-"id": "match-0750c2ea1debfd05",
-"j": 13,
-"date": "2026-12-20",
-"time": "11:15",
-"status": "sched",
-"home": "CLUB HOQUEI MOLLERUSSA",
-"away": "CP CONGRÉS",
-"hg": null,
-"ag": null
-},
-{
 "id": "match-98d14e63f15d9b27",
 "j": 13,
 "date": "2026-12-20",
@@ -1133,6 +1122,17 @@
 "status": "sched",
 "home": "FUTBOL CLUB MARTINENC",
 "away": "AUTO VIGATANA PATÍ VIC",
+"hg": null,
+"ag": null
+},
+{
+"id": "match-0750c2ea1debfd05",
+"j": 13,
+"date": "2026-12-20",
+"time": "16:00",
+"status": "sched",
+"home": "CLUB HOQUEI MOLLERUSSA",
+"away": "CP CONGRÉS",
 "hg": null,
 "ag": null
 },
@@ -1155,6 +1155,17 @@
 "status": "sched",
 "home": "CP CALDES",
 "away": "CP MASQUEFA",
+"hg": null,
+"ag": null
+},
+{
+"id": "match-b9593daf9489d3f6",
+"j": 14,
+"date": "2027-01-09",
+"time": "15:00",
+"status": "sched",
+"home": "CLUB PATI TORRELLES",
+"away": "CP RIUDOMS",
 "hg": null,
 "ag": null
 },
@@ -1221,17 +1232,6 @@
 "status": "sched",
 "home": "CP CONGRÉS",
 "away": "FUTBOL CLUB MARTINENC",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-b9593daf9489d3f6",
-"j": 14,
-"date": "2027-01-10",
-"time": "14:30",
-"status": "sched",
-"home": "CLUB PATI TORRELLES",
-"away": "CP RIUDOMS",
 "hg": null,
 "ag": null
 },
