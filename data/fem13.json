@@ -1,6 +1,6 @@
 {
 "id": "fem13",
-"updated": "2026-12-04T10:16:15+00:00",
+"updated": "2026-12-04T21:29:41+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/fem-13-plata-2026-2027/results/",
 "matches": [
 {
@@ -920,8 +920,8 @@
 "id": "match-c7268836a562c00e",
 "j": 11,
 "date": "2026-12-04",
-"time": "20:10",
-"status": "sched",
+"time": null,
+"status": "live",
 "home": "FITONATUR IGUALADA FEMENÍ HCP",
 "away": "AUTO VIGATANA PATÍ VIC",
 "hg": null,
