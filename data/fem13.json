@@ -1,6 +1,6 @@
 {
 "id": "fem13",
-"updated": "2026-12-05T15:59:14+00:00",
+"updated": "2026-12-05T22:36:39+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/fem-13-plata-2026-2027/results/",
 "matches": [
 {
@@ -928,24 +928,13 @@
 "ag": 8
 },
 {
-"id": "match-c2884d2e23dcc1c8",
+"id": "match-13e3a819a47fee89",
 "j": 11,
 "date": "2026-12-05",
 "time": null,
 "status": "live",
-"home": "FUTBOL CLUB MARTINENC",
-"away": "CLUB HOQUEI SANTA PERPÈTUA",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-fdccc56e18464a37",
-"j": 11,
-"date": "2026-12-05",
-"time": "17:00",
-"status": "sched",
-"home": "CP CALDES",
-"away": "CLUB HOQUEI MOLINS DE REI",
+"home": "CLUB HOQUEI MOLLERUSSA",
+"away": "VICIO PHC SANT CUGAT",
 "hg": null,
 "ag": null
 },
@@ -953,21 +942,32 @@
 "id": "match-6306d41ca7ebddee",
 "j": 11,
 "date": "2026-12-05",
-"time": "17:30",
-"status": "sched",
+"time": null,
+"status": "live",
 "home": "CLUB PATÍ RODA-FOLGUEROLES",
 "away": "CLUB PATI VILAFRANCA AKO",
 "hg": null,
 "ag": null
 },
 {
-"id": "match-13e3a819a47fee89",
+"id": "match-fdccc56e18464a37",
 "j": 11,
 "date": "2026-12-05",
-"time": "17:45",
-"status": "sched",
-"home": "CLUB HOQUEI MOLLERUSSA",
-"away": "VICIO PHC SANT CUGAT",
+"time": null,
+"status": "live",
+"home": "CP CALDES",
+"away": "CLUB HOQUEI MOLINS DE REI",
+"hg": null,
+"ag": null
+},
+{
+"id": "match-c2884d2e23dcc1c8",
+"j": 11,
+"date": "2026-12-05",
+"time": null,
+"status": "live",
+"home": "FUTBOL CLUB MARTINENC",
+"away": "CLUB HOQUEI SANTA PERPÈTUA",
 "hg": null,
 "ag": null
 },

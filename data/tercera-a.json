@@ -1,6 +1,6 @@
 {
 "id": "tercera-a",
-"updated": "2026-12-05T15:59:15+00:00",
+"updated": "2026-12-05T22:36:40+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/tercera-catalana-masculina-2026-2027/grup/3a-catalana-grup-b/results/",
 "matches": [
 {
@@ -895,6 +895,28 @@
 "ag": null
 },
 {
+"id": "match-cc4ea4854f78e03c",
+"j": 11,
+"date": "2026-12-05",
+"time": null,
+"status": "live",
+"home": "CH NAVARCLES",
+"away": "RIBES CP A A",
+"hg": null,
+"ag": null
+},
+{
+"id": "match-877f7fe4e68d666a",
+"j": 11,
+"date": "2026-12-05",
+"time": null,
+"status": "live",
+"home": "CLUB HOQUEI CADÍ",
+"away": "CH JUNEDA A",
+"hg": null,
+"ag": null
+},
+{
 "id": "match-0fedfb9b18ff4463",
 "j": 11,
 "date": "2026-12-05",
@@ -906,46 +928,24 @@
 "ag": null
 },
 {
-"id": "match-bbd05bd4d7d7e071",
-"j": 11,
-"date": "2026-12-05",
-"time": "17:00",
-"status": "sched",
-"home": "TRANSLOP ALCAÑIZ CLUB PATIN",
-"away": "CP MANRESA",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-877f7fe4e68d666a",
-"j": 11,
-"date": "2026-12-05",
-"time": "17:30",
-"status": "sched",
-"home": "CLUB HOQUEI CADÍ",
-"away": "CH JUNEDA A",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-cc4ea4854f78e03c",
-"j": 11,
-"date": "2026-12-05",
-"time": "19:00",
-"status": "sched",
-"home": "CH NAVARCLES",
-"away": "RIBES CP A A",
-"hg": null,
-"ag": null
-},
-{
 "id": "match-185676c509181f50",
 "j": 11,
 "date": "2026-12-05",
-"time": "19:00",
-"status": "sched",
+"time": null,
+"status": "live",
 "home": "HOQUEI CASAL ESPLUGA",
 "away": "CLUB PATI TORRELLES A",
+"hg": null,
+"ag": null
+},
+{
+"id": "match-bbd05bd4d7d7e071",
+"j": 11,
+"date": "2026-12-05",
+"time": null,
+"status": "live",
+"home": "TRANSLOP ALCAÑIZ CLUB PATIN",
+"away": "CP MANRESA",
 "hg": null,
 "ag": null
 },
