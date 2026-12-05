@@ -1,6 +1,6 @@
 {
 "id": "tercera-a",
-"updated": "2026-12-04T10:16:17+00:00",
+"updated": "2026-12-05T15:59:15+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/tercera-catalana-masculina-2026-2027/grup/3a-catalana-grup-b/results/",
 "matches": [
 {
@@ -898,8 +898,8 @@
 "id": "match-0fedfb9b18ff4463",
 "j": 11,
 "date": "2026-12-05",
-"time": "12:30",
-"status": "sched",
+"time": null,
+"status": "live",
 "home": "CP CORBERA",
 "away": "CP RIUDOMS",
 "hg": null,

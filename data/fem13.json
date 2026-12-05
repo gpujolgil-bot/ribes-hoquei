@@ -1,6 +1,6 @@
 {
 "id": "fem13",
-"updated": "2026-12-04T21:29:41+00:00",
+"updated": "2026-12-05T15:59:14+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/fem-13-plata-2026-2027/results/",
 "matches": [
 {
@@ -921,18 +921,18 @@
 "j": 11,
 "date": "2026-12-04",
 "time": null,
-"status": "live",
+"status": "ft",
 "home": "FITONATUR IGUALADA FEMENÍ HCP",
 "away": "AUTO VIGATANA PATÍ VIC",
-"hg": null,
-"ag": null
+"hg": 0,
+"ag": 8
 },
 {
 "id": "match-c2884d2e23dcc1c8",
 "j": 11,
 "date": "2026-12-05",
-"time": "10:00",
-"status": "sched",
+"time": null,
+"status": "live",
 "home": "FUTBOL CLUB MARTINENC",
 "away": "CLUB HOQUEI SANTA PERPÈTUA",
 "hg": null,
@@ -990,6 +990,17 @@
 "status": "sched",
 "home": "VICIO PHC SANT CUGAT",
 "away": "FUTBOL CLUB MARTINENC",
+"hg": null,
+"ag": null
+},
+{
+"id": "match-f89bdf01b7dd727a",
+"j": 12,
+"date": "2026-12-12",
+"time": "12:45",
+"status": "sched",
+"home": "RIBES CP",
+"away": "CP CALDES",
 "hg": null,
 "ag": null
 },
@@ -1056,17 +1067,6 @@
 "status": "sched",
 "home": "CLUB PATI TORRELLES",
 "away": "CLUB PATÍ RODA-FOLGUEROLES",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-f89bdf01b7dd727a",
-"j": 12,
-"date": "2026-12-13",
-"time": "17:15",
-"status": "sched",
-"home": "RIBES CP",
-"away": "CP CALDES",
 "hg": null,
 "ag": null
 },
