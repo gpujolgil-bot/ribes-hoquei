@@ -1,6 +1,6 @@
 {
 "id": "fem13",
-"updated": "2026-12-06T16:01:22+00:00",
+"updated": "2026-12-07T02:58:10+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/fem-13-plata-2026-2027/results/",
 "matches": [
 {
@@ -975,8 +975,8 @@
 "id": "match-410e06d39de3a203",
 "j": 11,
 "date": "2026-12-06",
-"time": null,
-"status": "live",
+"time": "11:15",
+"status": "sched",
 "home": "CH MATARÓ",
 "away": "CP CONGRÉS",
 "hg": null,

@@ -1,6 +1,6 @@
 {
 "id": "tercera-a",
-"updated": "2026-12-06T22:47:57+00:00",
+"updated": "2026-12-07T02:58:11+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/tercera-catalana-masculina-2026-2027/grup/3a-catalana-grup-b/results/",
 "matches": [
 {
@@ -953,8 +953,8 @@
 "id": "match-cf43b069db210589",
 "j": 11,
 "date": "2026-12-06",
-"time": null,
-"status": "live",
+"time": "17:00",
+"status": "sched",
 "home": "CLUB PATI CUBELLES",
 "away": "VICIO PHC SANT CUGAT",
 "hg": null,
@@ -964,8 +964,8 @@
 "id": "match-d8e1fafac37d5c5c",
 "j": 11,
 "date": "2026-12-06",
-"time": null,
-"status": "live",
+"time": "20:00",
+"status": "sched",
 "home": "JOIERIA MONER SANT RAMON A",
 "away": "CLUB PATÍ MONJOS A",
 "hg": null,
