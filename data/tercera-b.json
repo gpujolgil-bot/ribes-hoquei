@@ -1,6 +1,6 @@
 {
 "id": "tercera-b",
-"updated": "2026-12-03T15:53:44+00:00",
+"updated": "2026-12-10T22:49:22+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/tercera-catalana-masculina-2026-2027/grup/3a-catalana-grup-e/results/",
 "matches": [
 {
@@ -620,6 +620,17 @@
 "ag": null
 },
 {
+"id": "match-487b5faa0b95e6c3",
+"j": 10,
+"date": "2026-12-11",
+"time": "21:35",
+"status": "sched",
+"home": "IGUALADA HC B",
+"away": "CLUB PATÍ MONJOS B",
+"hg": null,
+"ag": null
+},
+{
 "id": "match-73d72686798d256b",
 "j": 10,
 "date": "2026-12-12",
@@ -638,17 +649,6 @@
 "status": "sched",
 "home": "CLUB PATI CALAFELL",
 "away": "PONS LLEIDA A",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-487b5faa0b95e6c3",
-"j": 10,
-"date": "2026-12-12",
-"time": "20:00",
-"status": "sched",
-"home": "IGUALADA HC B",
-"away": "CLUB PATÍ MONJOS B",
 "hg": null,
 "ag": null
 },
@@ -752,32 +752,10 @@
 "ag": null
 },
 {
-"id": "match-e6307d1d33b674dd",
-"j": 12,
-"date": "2027-01-08",
-"time": "21:45",
-"status": "sched",
-"home": "IGUALADA HC B",
-"away": "HOQUEI CLUB CASTELLAR",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-44631387f077242b",
-"j": 12,
-"date": "2027-01-09",
-"time": "16:00",
-"status": "sched",
-"home": "HC VILA-SANA ALPICAT",
-"away": "PONS LLEIDA A",
-"hg": null,
-"ag": null
-},
-{
 "id": "match-049f3bb4053c929b",
 "j": 12,
 "date": "2027-01-09",
-"time": "19:30",
+"time": "18:00",
 "status": "sched",
 "home": "CLUB PATI CALAFELL",
 "away": "CLUB PATÍ MONJOS B",
@@ -796,6 +774,17 @@
 "ag": null
 },
 {
+"id": "match-e6307d1d33b674dd",
+"j": 12,
+"date": "2027-01-10",
+"time": "13:00",
+"status": "sched",
+"home": "IGUALADA HC B",
+"away": "HOQUEI CLUB CASTELLAR",
+"hg": null,
+"ag": null
+},
+{
 "id": "match-e5f4a45b33e22945",
 "j": 12,
 "date": "2027-01-10",
@@ -803,6 +792,17 @@
 "status": "sched",
 "home": "JOIERIA MONER SANT RAMON B",
 "away": "CP VILANOVA A",
+"hg": null,
+"ag": null
+},
+{
+"id": "match-44631387f077242b",
+"j": 12,
+"date": "2027-01-10",
+"time": "20:00",
+"status": "sched",
+"home": "HC VILA-SANA ALPICAT",
+"away": "PONS LLEIDA A",
 "hg": null,
 "ag": null
 },
@@ -873,17 +873,6 @@
 "ag": null
 },
 {
-"id": "match-230c619dedfa2b67",
-"j": 14,
-"date": "2027-01-22",
-"time": "21:55",
-"status": "sched",
-"home": "CP MASQUEFA",
-"away": "HC VALLS",
-"hg": null,
-"ag": null
-},
-{
 "id": "match-912a272850638e09",
 "j": 14,
 "date": "2027-01-23",
@@ -913,6 +902,17 @@
 "status": "sched",
 "home": "CH JUNEDA B",
 "away": "JOIERIA MONER SANT RAMON B",
+"hg": null,
+"ag": null
+},
+{
+"id": "match-230c619dedfa2b67",
+"j": 14,
+"date": "2027-01-23",
+"time": "18:30",
+"status": "sched",
+"home": "CP MASQUEFA",
+"away": "HC VALLS",
 "hg": null,
 "ag": null
 },

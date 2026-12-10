@@ -1,6 +1,6 @@
 {
 "id": "benjami-b",
-"updated": "2026-12-03T15:53:38+00:00",
+"updated": "2026-12-10T22:49:17+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/benjami-plata-barcelona-2026-2027/grup/bcn-benjami-plata-5/results/",
 "matches": [
 {
@@ -633,8 +633,8 @@
 {
 "id": "match-bd43a14682d5859f",
 "j": 12,
-"date": "2026-12-20",
-"time": "10:00",
+"date": "2026-12-19",
+"time": "17:30",
 "status": "sched",
 "home": "CLUB PATÍ VILAFRANCA AKO B B",
 "away": "CP CORBERA B",
@@ -708,21 +708,10 @@
 "ag": null
 },
 {
-"id": "match-872f0160df28511b",
-"j": 13,
-"date": "2027-01-09",
-"time": "15:00",
-"status": "sched",
-"home": "IGUALADA HC D",
-"away": "CLUB PATÍ VILAFRANCA AKO B B",
-"hg": null,
-"ag": null
-},
-{
 "id": "match-0912aacc80066fe0",
 "j": 13,
 "date": "2027-01-10",
-"time": "10:00",
+"time": "11:15",
 "status": "sched",
 "home": "CLUB PATI CUBELLES A A",
 "away": "CLUB PATI TORRELLES",
@@ -730,10 +719,21 @@
 "ag": null
 },
 {
+"id": "match-872f0160df28511b",
+"j": 13,
+"date": "2027-01-10",
+"time": "12:00",
+"status": "sched",
+"home": "IGUALADA HC D",
+"away": "CLUB PATÍ VILAFRANCA AKO B B",
+"hg": null,
+"ag": null
+},
+{
 "id": "match-179f1b19d14af9cc",
 "j": 13,
 "date": "2027-01-10",
-"time": "11:15",
+"time": "18:15",
 "status": "sched",
 "home": "RIBES CP B B",
 "away": "HC MONTBUI",
@@ -829,17 +829,6 @@
 "ag": null
 },
 {
-"id": "match-fd72b0e5abf6a930",
-"j": 15,
-"date": "2027-01-23",
-"time": "14:45",
-"status": "sched",
-"home": "CP MASQUEFA B",
-"away": "CLUB PATI TORRELLES",
-"hg": null,
-"ag": null
-},
-{
 "id": "match-8e3d08ded0376f43",
 "j": 15,
 "date": "2027-01-23",
@@ -847,6 +836,17 @@
 "status": "sched",
 "home": "IGUALADA HC D",
 "away": "CAPELLADES",
+"hg": null,
+"ag": null
+},
+{
+"id": "match-fd72b0e5abf6a930",
+"j": 15,
+"date": "2027-01-23",
+"time": "17:15",
+"status": "sched",
+"home": "CP MASQUEFA B",
+"away": "CLUB PATI TORRELLES",
 "hg": null,
 "ag": null
 },

@@ -1,6 +1,6 @@
 {
 "id": "tercera-a",
-"updated": "2026-12-07T19:39:01+00:00",
+"updated": "2026-12-10T22:49:21+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/tercera-catalana-masculina-2026-2027/grup/3a-catalana-grup-b/results/",
 "matches": [
 {
@@ -1214,17 +1214,6 @@
 "ag": null
 },
 {
-"id": "match-47c8a76fb2780401",
-"j": 14,
-"date": "2027-01-10",
-"time": "18:30",
-"status": "sched",
-"home": "RIBES CP A A",
-"away": "CLUB PATI CUBELLES",
-"hg": null,
-"ag": null
-},
-{
 "id": "match-25137d1e4b76c0f7",
 "j": 14,
 "date": "2027-01-10",
@@ -1232,6 +1221,17 @@
 "status": "sched",
 "home": "CLUB PATI TORRELLES A",
 "away": "CP CORBERA",
+"hg": null,
+"ag": null
+},
+{
+"id": "match-47c8a76fb2780401",
+"j": 14,
+"date": "2027-01-10",
+"time": "19:30",
+"status": "sched",
+"home": "RIBES CP A A",
+"away": "CLUB PATI CUBELLES",
 "hg": null,
 "ag": null
 },
@@ -1360,7 +1360,7 @@
 "id": "match-48edca3ca60c6f39",
 "j": 16,
 "date": "2027-01-23",
-"time": "16:00",
+"time": "17:00",
 "status": "sched",
 "home": "CLUB HOQUEI CADÍ",
 "away": "CP MANRESA",
@@ -2182,6 +2182,17 @@
 "ag": null
 },
 {
+"id": "match-bfa2ea54adc27310",
+"j": 25,
+"date": "2027-04-11",
+"time": "15:00",
+"status": "sched",
+"home": "CLUB HOQUEI CADÍ",
+"away": "VICIO PHC SANT CUGAT",
+"hg": null,
+"ag": null
+},
+{
 "id": "match-c93774389a828523",
 "j": 25,
 "date": "2027-04-11",
@@ -2189,17 +2200,6 @@
 "status": "sched",
 "home": "CLUB PATI CUBELLES",
 "away": "CP RIUDOMS",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-bfa2ea54adc27310",
-"j": 25,
-"date": "2027-04-11",
-"time": "17:00",
-"status": "sched",
-"home": "CLUB HOQUEI CADÍ",
-"away": "VICIO PHC SANT CUGAT",
 "hg": null,
 "ag": null
 },
