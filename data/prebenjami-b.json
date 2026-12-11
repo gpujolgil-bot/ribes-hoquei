@@ -1,6 +1,6 @@
 {
 "id": "prebenjami-b",
-"updated": "2026-11-30T03:05:57+00:00",
+"updated": "2026-12-11T23:34:06+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/prebenjami-plata-barcelona-2026-2027/grup/bcn-prebenjami-plata-4/results/",
 "matches": [
 {
@@ -510,59 +510,59 @@
 "ag": 4
 },
 {
-"id": "match-f54249dd8d8dc9be",
+"id": "match-317f20f7749c993c",
 "j": 10,
 "date": "2026-11-28",
-"time": "10:00",
-"status": "sched",
-"home": "CP RIUDEBITLLES B",
-"away": "HF SANT JOSEP SANT SADURNÍ D",
-"hg": null,
-"ag": null
+"time": null,
+"status": "ft",
+"home": "CLUB HOQUEI PRAT",
+"away": "CP CORBERA",
+"hg": 4,
+"ag": 0
 },
 {
 "id": "match-ba95f67f54913259",
 "j": 10,
 "date": "2026-11-28",
-"time": "10:15",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "CP MONTESQUIU",
 "away": "INNOAESTHETICS HC SANT JUST A",
-"hg": null,
-"ag": null
+"hg": 2,
+"ag": 2
+},
+{
+"id": "match-f54249dd8d8dc9be",
+"j": 10,
+"date": "2026-11-28",
+"time": null,
+"status": "ft",
+"home": "CP RIUDEBITLLES B",
+"away": "HF SANT JOSEP SANT SADURNÍ D",
+"hg": 1,
+"ag": 3
 },
 {
 "id": "match-a7badba9c17b24d0",
 "j": 10,
 "date": "2026-11-28",
-"time": "10:15",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "CP VILANOVA A",
 "away": "HC MONTBUI",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-317f20f7749c993c",
-"j": 10,
-"date": "2026-11-28",
-"time": "17:15",
-"status": "sched",
-"home": "CLUB HOQUEI PRAT",
-"away": "CP CORBERA",
-"hg": null,
-"ag": null
+"hg": 3,
+"ag": 2
 },
 {
 "id": "match-6a663bdb4e1fbfbd",
 "j": 10,
 "date": "2026-11-29",
-"time": "11:15",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "RIBES CP B",
 "away": "CP SUBUR SITGES",
-"hg": null,
-"ag": null
+"hg": 2,
+"ag": 3
 },
 {
 "id": "match-847169c02110c486",
@@ -620,17 +620,6 @@
 "ag": null
 },
 {
-"id": "match-01911d7b03c05287",
-"j": 12,
-"date": "2026-12-19",
-"time": "10:00",
-"status": "sched",
-"home": "CP RIUDEBITLLES B",
-"away": "CP CORBERA",
-"hg": null,
-"ag": null
-},
-{
 "id": "match-55b29d932e1164b3",
 "j": 12,
 "date": "2026-12-19",
@@ -653,6 +642,17 @@
 "ag": null
 },
 {
+"id": "match-01911d7b03c05287",
+"j": 12,
+"date": "2026-12-19",
+"time": "16:00",
+"status": "sched",
+"home": "CP RIUDEBITLLES B",
+"away": "CP CORBERA",
+"hg": null,
+"ag": null
+},
+{
 "id": "match-427a6eb8ac619986",
 "j": 12,
 "date": "2026-12-19",
@@ -671,17 +671,6 @@
 "status": "sched",
 "home": "RIBES CP B",
 "away": "HF SANT JOSEP SANT SADURNÍ D",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-0ac89b3eee45f1dd",
-"j": 13,
-"date": "2027-01-09",
-"time": "10:00",
-"status": "sched",
-"home": "CP SUBUR SITGES",
-"away": "INNOAESTHETICS HC SANT JUST A",
 "hg": null,
 "ag": null
 },
@@ -715,6 +704,17 @@
 "status": "sched",
 "home": "CP CORBERA",
 "away": "CP VILANOVA A",
+"hg": null,
+"ag": null
+},
+{
+"id": "match-0ac89b3eee45f1dd",
+"j": 13,
+"date": "2027-01-09",
+"time": "16:00",
+"status": "sched",
+"home": "CP SUBUR SITGES",
+"away": "INNOAESTHETICS HC SANT JUST A",
 "hg": null,
 "ag": null
 },
