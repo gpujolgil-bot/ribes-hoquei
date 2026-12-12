@@ -1,6 +1,6 @@
 {
 "id": "alevi",
-"updated": "2026-12-10T22:49:18+00:00",
+"updated": "2026-12-12T13:19:25+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/alevi-plata-2026-2027/grup/alevi-plata-2/results/",
 "matches": [
 {
@@ -667,8 +667,8 @@
 "id": "match-c86db55c360f196f",
 "j": 11,
 "date": "2026-12-12",
-"time": "11:00",
-"status": "sched",
+"time": null,
+"status": "live",
 "home": "CLUB HOQUEI CASTELLET",
 "away": "HC VALLS FM LOGISTIC B",
 "hg": null,
@@ -678,8 +678,8 @@
 "id": "match-356d2c6a5c3bb9a1",
 "j": 11,
 "date": "2026-12-12",
-"time": "11:30",
-"status": "sched",
+"time": null,
+"status": "live",
 "home": "CP SUBUR SITGES",
 "away": "CP RIUDEBITLLES B",
 "hg": null,

@@ -1,6 +1,6 @@
 {
 "id": "infantil",
-"updated": "2026-12-10T22:49:19+00:00",
+"updated": "2026-12-12T13:19:26+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/infantil-plata-2026-2027/grup/infantil-plata-6/results/",
 "matches": [
 {
@@ -788,8 +788,8 @@
 "id": "match-4dfdd7f79b8579fd",
 "j": 11,
 "date": "2026-12-12",
-"time": "11:15",
-"status": "sched",
+"time": null,
+"status": "live",
 "home": "CLUB PATÍ MONJOS",
 "away": "CLUB HOQUEI VILA-SECA B",
 "hg": null,
@@ -799,8 +799,8 @@
 "id": "match-ba5195c80f67f455",
 "j": 11,
 "date": "2026-12-12",
-"time": "12:15",
-"status": "sched",
+"time": null,
+"status": "live",
 "home": "HOQUEI CASAL ESPLUGA",
 "away": "RIBES CP",
 "hg": null,

@@ -1,6 +1,6 @@
 {
 "id": "prebenjami-a",
-"updated": "2026-12-11T23:34:05+00:00",
+"updated": "2026-12-12T13:19:21+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/prebenjami-plata-barcelona-2026-2027/grup/bcn-prebenjami-plata-2/results/",
 "matches": [
 {
@@ -656,8 +656,8 @@
 "id": "match-87cf135d0902db17",
 "j": 10,
 "date": "2026-12-12",
-"time": "10:15",
-"status": "sched",
+"time": null,
+"status": "live",
 "home": "HOQUEI CLUB CASTELLAR A",
 "away": "CLUB PATÍ VILAFRANCA AKO C",
 "hg": null,
