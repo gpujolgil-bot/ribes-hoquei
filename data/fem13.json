@@ -1,6 +1,6 @@
 {
 "id": "fem13",
-"updated": "2026-12-12T13:19:27+00:00",
+"updated": "2026-12-12T22:49:56+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/fem-13-plata-2026-2027/results/",
 "matches": [
 {
@@ -983,6 +983,39 @@
 "ag": null
 },
 {
+"id": "match-79803471f6282439",
+"j": 12,
+"date": "2026-12-12",
+"time": null,
+"status": "live",
+"home": "AUTO VIGATANA PATÍ VIC",
+"away": "CLUB HOQUEI MOLLERUSSA",
+"hg": null,
+"ag": null
+},
+{
+"id": "match-025baf139d4d9654",
+"j": 12,
+"date": "2026-12-12",
+"time": null,
+"status": "live",
+"home": "CLUB PATI VILAFRANCA AKO",
+"away": "CLUB HOQUEI CASTELLET",
+"hg": null,
+"ag": null
+},
+{
+"id": "match-30075499c02a078e",
+"j": 12,
+"date": "2026-12-12",
+"time": null,
+"status": "live",
+"home": "CP MASQUEFA",
+"away": "CH MATARÓ",
+"hg": null,
+"ag": null
+},
+{
 "id": "match-f89bdf01b7dd727a",
 "j": 12,
 "date": "2026-12-12",
@@ -1001,39 +1034,6 @@
 "status": "live",
 "home": "VICIO PHC SANT CUGAT",
 "away": "FUTBOL CLUB MARTINENC",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-79803471f6282439",
-"j": 12,
-"date": "2026-12-12",
-"time": "16:00",
-"status": "sched",
-"home": "AUTO VIGATANA PATÍ VIC",
-"away": "CLUB HOQUEI MOLLERUSSA",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-30075499c02a078e",
-"j": 12,
-"date": "2026-12-12",
-"time": "17:15",
-"status": "sched",
-"home": "CP MASQUEFA",
-"away": "CH MATARÓ",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-025baf139d4d9654",
-"j": 12,
-"date": "2026-12-12",
-"time": "17:45",
-"status": "sched",
-"home": "CLUB PATI VILAFRANCA AKO",
-"away": "CLUB HOQUEI CASTELLET",
 "hg": null,
 "ag": null
 },

@@ -1,6 +1,6 @@
 {
 "id": "benjami-a",
-"updated": "2026-12-11T23:34:07+00:00",
+"updated": "2026-12-12T22:49:51+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/benjami-or-barcelona-2026-2027/grup/bcn-benjami-or-5/results/",
 "matches": [
 {
@@ -337,8 +337,8 @@
 "id": "match-09b6bfefc7cb6f16",
 "j": 11,
 "date": "2026-12-12",
-"time": "15:00",
-"status": "sched",
+"time": null,
+"status": "live",
 "home": "CE NOIA FREIXENET",
 "away": "CLUB HOQUEI VILASSAR",
 "hg": null,

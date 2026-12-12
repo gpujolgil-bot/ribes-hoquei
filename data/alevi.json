@@ -1,6 +1,6 @@
 {
 "id": "alevi",
-"updated": "2026-12-12T13:19:25+00:00",
+"updated": "2026-12-12T22:49:53+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/alevi-plata-2026-2027/grup/alevi-plata-2/results/",
 "matches": [
 {
@@ -664,6 +664,17 @@
 "ag": 8
 },
 {
+"id": "match-2fc915381b4d4781",
+"j": 11,
+"date": "2026-12-12",
+"time": null,
+"status": "live",
+"home": "CEH OLÍMPIC REUS A",
+"away": "RIBES CP",
+"hg": null,
+"ag": null
+},
+{
 "id": "match-c86db55c360f196f",
 "j": 11,
 "date": "2026-12-12",
@@ -682,17 +693,6 @@
 "status": "live",
 "home": "CP SUBUR SITGES",
 "away": "CP RIUDEBITLLES B",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-2fc915381b4d4781",
-"j": 11,
-"date": "2026-12-12",
-"time": "16:45",
-"status": "sched",
-"home": "CEH OLÍMPIC REUS A",
-"away": "RIBES CP",
 "hg": null,
 "ag": null
 },

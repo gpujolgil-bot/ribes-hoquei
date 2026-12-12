@@ -1,6 +1,6 @@
 {
 "id": "tercera-b",
-"updated": "2026-12-11T23:34:12+00:00",
+"updated": "2026-12-12T22:49:58+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/tercera-catalana-masculina-2026-2027/grup/3a-catalana-grup-e/results/",
 "matches": [
 {
@@ -631,24 +631,24 @@
 "ag": null
 },
 {
-"id": "match-73d72686798d256b",
+"id": "match-c403bde5eafd5f79",
 "j": 10,
 "date": "2026-12-12",
-"time": "18:30",
-"status": "sched",
-"home": "CP MASQUEFA",
-"away": "CP VILANOVA A",
+"time": null,
+"status": "live",
+"home": "CLUB PATI CALAFELL",
+"away": "PONS LLEIDA A",
 "hg": null,
 "ag": null
 },
 {
-"id": "match-c403bde5eafd5f79",
+"id": "match-73d72686798d256b",
 "j": 10,
 "date": "2026-12-12",
-"time": "19:30",
-"status": "sched",
-"home": "CLUB PATI CALAFELL",
-"away": "PONS LLEIDA A",
+"time": null,
+"status": "live",
+"home": "CP MASQUEFA",
+"away": "CP VILANOVA A",
 "hg": null,
 "ag": null
 },

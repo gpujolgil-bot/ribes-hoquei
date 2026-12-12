@@ -1,6 +1,6 @@
 {
 "id": "infantil",
-"updated": "2026-12-12T13:19:26+00:00",
+"updated": "2026-12-12T22:49:54+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/infantil-plata-2026-2027/grup/infantil-plata-6/results/",
 "matches": [
 {
@@ -785,6 +785,17 @@
 "ag": 2
 },
 {
+"id": "match-bcfa220303e42d0d",
+"j": 11,
+"date": "2026-12-12",
+"time": null,
+"status": "live",
+"home": "CE NOIA FREIXENET C",
+"away": "CLUB PATI CALAFELL B",
+"hg": null,
+"ag": null
+},
+{
 "id": "match-4dfdd7f79b8579fd",
 "j": 11,
 "date": "2026-12-12",
@@ -796,6 +807,17 @@
 "ag": null
 },
 {
+"id": "match-e2478d9b850c68d3",
+"j": 11,
+"date": "2026-12-12",
+"time": null,
+"status": "live",
+"home": "HC VALLS FM LOGISTIC",
+"away": "CP SUBUR SITGES B",
+"hg": null,
+"ag": null
+},
+{
 "id": "match-ba5195c80f67f455",
 "j": 11,
 "date": "2026-12-12",
@@ -803,28 +825,6 @@
 "status": "live",
 "home": "HOQUEI CASAL ESPLUGA",
 "away": "RIBES CP",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-e2478d9b850c68d3",
-"j": 11,
-"date": "2026-12-12",
-"time": "15:15",
-"status": "sched",
-"home": "HC VALLS FM LOGISTIC",
-"away": "CP SUBUR SITGES B",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-bcfa220303e42d0d",
-"j": 11,
-"date": "2026-12-12",
-"time": "17:30",
-"status": "sched",
-"home": "CE NOIA FREIXENET C",
-"away": "CLUB PATI CALAFELL B",
 "hg": null,
 "ag": null
 },

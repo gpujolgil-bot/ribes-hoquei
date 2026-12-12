@@ -1,6 +1,6 @@
 {
 "id": "prebenjami-a",
-"updated": "2026-12-12T13:19:21+00:00",
+"updated": "2026-12-12T22:49:48+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/prebenjami-plata-barcelona-2026-2027/grup/bcn-prebenjami-plata-2/results/",
 "matches": [
 {
@@ -667,8 +667,8 @@
 "id": "match-f418e514262dd4e2",
 "j": 11,
 "date": "2026-12-12",
-"time": "15:15",
-"status": "sched",
+"time": null,
+"status": "live",
 "home": "CLUB PATÍ VOLTREGÀ C",
 "away": "CH LES FRANQUESES B",
 "hg": null,
@@ -678,8 +678,8 @@
 "id": "match-90f3611fd229ae8f",
 "j": 11,
 "date": "2026-12-12",
-"time": "17:45",
-"status": "sched",
+"time": null,
+"status": "live",
 "home": "CP FOLGUEROLES B",
 "away": "MOLLET HC A",
 "hg": null,

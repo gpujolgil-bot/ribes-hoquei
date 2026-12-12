@@ -1,6 +1,6 @@
 {
 "id": "prebenjami-b",
-"updated": "2026-12-12T13:19:22+00:00",
+"updated": "2026-12-12T22:49:50+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/prebenjami-plata-barcelona-2026-2027/grup/bcn-prebenjami-plata-4/results/",
 "matches": [
 {
@@ -601,8 +601,8 @@
 "id": "match-a25d147154b962ca",
 "j": 11,
 "date": "2026-12-12",
-"time": "15:00",
-"status": "sched",
+"time": null,
+"status": "live",
 "home": "VICIO PHC SANT CUGAT D",
 "away": "CLUB HOQUEI PRAT",
 "hg": null,
