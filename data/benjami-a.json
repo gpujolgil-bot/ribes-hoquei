@@ -1,6 +1,6 @@
 {
 "id": "benjami-a",
-"updated": "2026-12-12T22:49:51+00:00",
+"updated": "2026-12-13T22:24:59+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/benjami-or-barcelona-2026-2027/grup/bcn-benjami-or-5/results/",
 "matches": [
 {
@@ -338,9 +338,20 @@
 "j": 11,
 "date": "2026-12-12",
 "time": null,
-"status": "live",
+"status": "ft",
 "home": "CE NOIA FREIXENET",
 "away": "CLUB HOQUEI VILASSAR",
+"hg": 9,
+"ag": 2
+},
+{
+"id": "match-c9519a10cdd7e390",
+"j": 11,
+"date": "2026-12-13",
+"time": null,
+"status": "live",
+"home": "CLUB PATÍ VOLTREGÀ B",
+"away": "VICIO PHC SANT CUGAT C",
 "hg": null,
 "ag": null
 },
@@ -348,21 +359,10 @@
 "id": "match-59dcf96dca1b3c78",
 "j": 11,
 "date": "2026-12-13",
-"time": "11:30",
-"status": "sched",
+"time": null,
+"status": "live",
 "home": "RIBES CP A A",
 "away": "SANT CELONI",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-c9519a10cdd7e390",
-"j": 11,
-"date": "2026-12-13",
-"time": "12:30",
-"status": "sched",
-"home": "CLUB PATÍ VOLTREGÀ B",
-"away": "VICIO PHC SANT CUGAT C",
 "hg": null,
 "ag": null
 },
@@ -413,8 +413,8 @@
 {
 "id": "match-fd970e5514aead34",
 "j": 13,
-"date": "2027-01-10",
-"time": "11:00",
+"date": "2027-01-09",
+"time": "18:00",
 "status": "sched",
 "home": "IGUALADA HC C",
 "away": "CLUB HOQUEI VILASSAR",
@@ -425,7 +425,7 @@
 "id": "match-51ed6a436c7c4e12",
 "j": 13,
 "date": "2027-01-10",
-"time": "12:30",
+"time": "11:30",
 "status": "sched",
 "home": "RIBES CP A A",
 "away": "VICIO PHC SANT CUGAT C",

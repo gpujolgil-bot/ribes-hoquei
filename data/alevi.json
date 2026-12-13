@@ -1,6 +1,6 @@
 {
 "id": "alevi",
-"updated": "2026-12-12T22:49:53+00:00",
+"updated": "2026-12-13T22:25:02+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/alevi-plata-2026-2027/grup/alevi-plata-2/results/",
 "matches": [
 {
@@ -668,51 +668,40 @@
 "j": 11,
 "date": "2026-12-12",
 "time": null,
-"status": "live",
+"status": "ft",
 "home": "CEH OLÍMPIC REUS A",
 "away": "RIBES CP",
-"hg": null,
-"ag": null
+"hg": 7,
+"ag": 4
 },
 {
 "id": "match-c86db55c360f196f",
 "j": 11,
 "date": "2026-12-12",
 "time": null,
-"status": "live",
+"status": "ft",
 "home": "CLUB HOQUEI CASTELLET",
 "away": "HC VALLS FM LOGISTIC B",
-"hg": null,
-"ag": null
+"hg": 5,
+"ag": 0
 },
 {
 "id": "match-356d2c6a5c3bb9a1",
 "j": 11,
 "date": "2026-12-12",
 "time": null,
-"status": "live",
+"status": "ft",
 "home": "CP SUBUR SITGES",
 "away": "CP RIUDEBITLLES B",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-e6efd924260d89f8",
-"j": 11,
-"date": "2026-12-13",
-"time": "12:30",
-"status": "sched",
-"home": "CLUB PATÍ VILAFRANCA AKO B B",
-"away": "CHP MCDONALD'S AMPOSTA B",
-"hg": null,
-"ag": null
+"hg": 2,
+"ag": 7
 },
 {
 "id": "match-33a0962f40be1db6",
 "j": 11,
 "date": "2026-12-13",
-"time": "14:00",
-"status": "sched",
+"time": null,
+"status": "live",
 "home": "CLUB HOQUEI VILA-SECA C",
 "away": "CLUB PATI CALAFELL D",
 "hg": null,
@@ -722,10 +711,21 @@
 "id": "match-61ff0ab0ebaa506e",
 "j": 11,
 "date": "2026-12-13",
-"time": "15:45",
-"status": "sched",
+"time": null,
+"status": "live",
 "home": "CLUB PATI CUBELLES B B",
 "away": "HCPIERA B",
+"hg": null,
+"ag": null
+},
+{
+"id": "match-e6efd924260d89f8",
+"j": 11,
+"date": "2026-12-13",
+"time": null,
+"status": "live",
+"home": "CLUB PATÍ VILAFRANCA AKO B B",
+"away": "CHP MCDONALD'S AMPOSTA B",
 "hg": null,
 "ag": null
 },
@@ -796,6 +796,17 @@
 "ag": null
 },
 {
+"id": "match-5d2dfa3a4c3cc090",
+"j": 13,
+"date": "2027-01-09",
+"time": "11:15",
+"status": "sched",
+"home": "CP SUBUR SITGES",
+"away": "CHP MCDONALD'S AMPOSTA B",
+"hg": null,
+"ag": null
+},
+{
 "id": "match-e58e90f1ad76200b",
 "j": 13,
 "date": "2027-01-09",
@@ -803,6 +814,17 @@
 "status": "sched",
 "home": "CLUB HOQUEI CASTELLET",
 "away": "RIBES CP",
+"hg": null,
+"ag": null
+},
+{
+"id": "match-d053b362ed0b7cdb",
+"j": 13,
+"date": "2027-01-09",
+"time": "15:45",
+"status": "sched",
+"home": "CLUB PATÍ VILAFRANCA AKO B B",
+"away": "HCPIERA B",
 "hg": null,
 "ag": null
 },
@@ -829,32 +851,10 @@
 "ag": null
 },
 {
-"id": "match-5d2dfa3a4c3cc090",
-"j": 13,
-"date": "2027-01-09",
-"time": "17:15",
-"status": "sched",
-"home": "CP SUBUR SITGES",
-"away": "CHP MCDONALD'S AMPOSTA B",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-d053b362ed0b7cdb",
-"j": 13,
-"date": "2027-01-10",
-"time": "10:00",
-"status": "sched",
-"home": "CLUB PATÍ VILAFRANCA AKO B B",
-"away": "HCPIERA B",
-"hg": null,
-"ag": null
-},
-{
 "id": "match-33d5544cb91251d4",
 "j": 13,
 "date": "2027-01-10",
-"time": "12:45",
+"time": "15:00",
 "status": "sched",
 "home": "CLUB HOQUEI VILA-SECA C",
 "away": "IGUALADA HC D",

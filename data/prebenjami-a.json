@@ -1,6 +1,6 @@
 {
 "id": "prebenjami-a",
-"updated": "2026-12-12T22:49:48+00:00",
+"updated": "2026-12-13T22:24:57+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/prebenjami-plata-barcelona-2026-2027/grup/bcn-prebenjami-plata-2/results/",
 "matches": [
 {
@@ -657,40 +657,40 @@
 "j": 10,
 "date": "2026-12-12",
 "time": null,
-"status": "live",
+"status": "ft",
 "home": "HOQUEI CLUB CASTELLAR A",
 "away": "CLUB PATÍ VILAFRANCA AKO C",
-"hg": null,
-"ag": null
+"hg": 4,
+"ag": 0
 },
 {
 "id": "match-f418e514262dd4e2",
 "j": 11,
 "date": "2026-12-12",
 "time": null,
-"status": "live",
+"status": "ft",
 "home": "CLUB PATÍ VOLTREGÀ C",
 "away": "CH LES FRANQUESES B",
-"hg": null,
-"ag": null
+"hg": 0,
+"ag": 4
 },
 {
 "id": "match-90f3611fd229ae8f",
 "j": 11,
 "date": "2026-12-12",
 "time": null,
-"status": "live",
+"status": "ft",
 "home": "CP FOLGUEROLES B",
 "away": "MOLLET HC A",
-"hg": null,
-"ag": null
+"hg": 3,
+"ag": 1
 },
 {
 "id": "match-5e52c46d3fb6cfc0",
 "j": 11,
 "date": "2026-12-13",
-"time": "09:30",
-"status": "sched",
+"time": null,
+"status": "live",
 "home": "CLUB HOQUEI ARENYS DE MAR A",
 "away": "CH MATARÓ B",
 "hg": null,
@@ -700,21 +700,10 @@
 "id": "match-bb258c9750527b2d",
 "j": 11,
 "date": "2026-12-13",
-"time": "10:00",
-"status": "sched",
+"time": null,
+"status": "live",
 "home": "CP MASQUEFA",
 "away": "RIBES CP A",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-7e5624d41047ac87",
-"j": 11,
-"date": "2026-12-13",
-"time": "11:15",
-"status": "sched",
-"home": "ROTOTANK BIGUES I RIELLS A",
-"away": "AUTO VIGATANA PATÍ VIC A",
 "hg": null,
 "ag": null
 },
@@ -722,10 +711,21 @@
 "id": "match-02d3b08f6963967d",
 "j": 11,
 "date": "2026-12-13",
-"time": "13:45",
-"status": "sched",
+"time": null,
+"status": "live",
 "home": "HF SANT JOSEP SANT SADURNÍ C",
 "away": "HOQUEI CLUB CASTELLAR A",
+"hg": null,
+"ag": null
+},
+{
+"id": "match-7e5624d41047ac87",
+"j": 11,
+"date": "2026-12-13",
+"time": null,
+"status": "live",
+"home": "ROTOTANK BIGUES I RIELLS A",
+"away": "AUTO VIGATANA PATÍ VIC A",
 "hg": null,
 "ag": null
 },

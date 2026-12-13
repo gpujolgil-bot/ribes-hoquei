@@ -1,6 +1,6 @@
 {
 "id": "fem13",
-"updated": "2026-12-12T22:49:56+00:00",
+"updated": "2026-12-13T22:25:04+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/fem-13-plata-2026-2027/results/",
 "matches": [
 {
@@ -975,85 +975,74 @@
 "id": "match-410e06d39de3a203",
 "j": 11,
 "date": "2026-12-06",
-"time": "11:15",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "CH MATARÓ",
 "away": "CP CONGRÉS",
-"hg": null,
-"ag": null
+"hg": 0,
+"ag": 6
 },
 {
 "id": "match-79803471f6282439",
 "j": 12,
 "date": "2026-12-12",
 "time": null,
-"status": "live",
+"status": "ft",
 "home": "AUTO VIGATANA PATÍ VIC",
 "away": "CLUB HOQUEI MOLLERUSSA",
-"hg": null,
-"ag": null
+"hg": 8,
+"ag": 1
 },
 {
 "id": "match-025baf139d4d9654",
 "j": 12,
 "date": "2026-12-12",
 "time": null,
-"status": "live",
+"status": "ft",
 "home": "CLUB PATI VILAFRANCA AKO",
 "away": "CLUB HOQUEI CASTELLET",
-"hg": null,
-"ag": null
+"hg": 4,
+"ag": 3
 },
 {
 "id": "match-30075499c02a078e",
 "j": 12,
 "date": "2026-12-12",
 "time": null,
-"status": "live",
+"status": "ft",
 "home": "CP MASQUEFA",
 "away": "CH MATARÓ",
-"hg": null,
-"ag": null
+"hg": 4,
+"ag": 0
 },
 {
 "id": "match-f89bdf01b7dd727a",
 "j": 12,
 "date": "2026-12-12",
 "time": null,
-"status": "live",
+"status": "ft",
 "home": "RIBES CP",
 "away": "CP CALDES",
-"hg": null,
-"ag": null
+"hg": 2,
+"ag": 4
 },
 {
 "id": "match-f15618794081bf16",
 "j": 12,
 "date": "2026-12-12",
 "time": null,
-"status": "live",
+"status": "ft",
 "home": "VICIO PHC SANT CUGAT",
 "away": "FUTBOL CLUB MARTINENC",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-faefd9cf805f0737",
-"j": 12,
-"date": "2026-12-13",
-"time": "11:15",
-"status": "sched",
-"home": "CP CONGRÉS",
-"away": "FITONATUR IGUALADA FEMENÍ HCP",
-"hg": null,
-"ag": null
+"hg": 3,
+"ag": 0
 },
 {
 "id": "match-0a58596a8fcee924",
 "j": 12,
 "date": "2026-12-13",
-"time": "12:30",
-"status": "sched",
+"time": null,
+"status": "live",
 "home": "CLUB HOQUEI MOLINS DE REI",
 "away": "HCSENTMENAT",
 "hg": null,
@@ -1063,10 +1052,21 @@
 "id": "match-622a6da9f79f8398",
 "j": 12,
 "date": "2026-12-13",
-"time": "15:45",
-"status": "sched",
+"time": null,
+"status": "live",
 "home": "CLUB PATI TORRELLES",
 "away": "CLUB PATÍ RODA-FOLGUEROLES",
+"hg": null,
+"ag": null
+},
+{
+"id": "match-faefd9cf805f0737",
+"j": 12,
+"date": "2026-12-13",
+"time": null,
+"status": "live",
+"home": "CP CONGRÉS",
+"away": "FITONATUR IGUALADA FEMENÍ HCP",
 "hg": null,
 "ag": null
 },
@@ -1118,7 +1118,7 @@
 "id": "match-98d14e63f15d9b27",
 "j": 13,
 "date": "2026-12-20",
-"time": "13:00",
+"time": "13:30",
 "status": "sched",
 "home": "FUTBOL CLUB MARTINENC",
 "away": "AUTO VIGATANA PATÍ VIC",
@@ -1184,7 +1184,7 @@
 "id": "match-5f2240ead48c9510",
 "j": 14,
 "date": "2027-01-09",
-"time": "17:00",
+"time": "16:30",
 "status": "sched",
 "home": "CP CALDES",
 "away": "HCSENTMENAT",
@@ -1203,13 +1203,13 @@
 "ag": null
 },
 {
-"id": "match-610282c49b8c66d5",
+"id": "match-30d31029e3c53437",
 "j": 14,
 "date": "2027-01-10",
 "time": "10:00",
 "status": "sched",
-"home": "CLUB PATI VILAFRANCA AKO",
-"away": "CLUB HOQUEI SANTA PERPÈTUA",
+"home": "RIBES CP",
+"away": "CLUB PATÍ RODA-FOLGUEROLES",
 "hg": null,
 "ag": null
 },
@@ -1217,7 +1217,7 @@
 "id": "match-70d9c96cff7a40d6",
 "j": 14,
 "date": "2027-01-10",
-"time": "11:15",
+"time": "11:00",
 "status": "sched",
 "home": "CH MATARÓ",
 "away": "CLUB HOQUEI MOLLERUSSA",
@@ -1225,24 +1225,24 @@
 "ag": null
 },
 {
-"id": "match-dceef378129eabdc",
+"id": "match-610282c49b8c66d5",
 "j": 14,
 "date": "2027-01-10",
 "time": "11:15",
 "status": "sched",
-"home": "CLUB HOQUEI MOLINS DE REI",
-"away": "CLUB HOQUEI CASTELLET",
+"home": "CLUB PATI VILAFRANCA AKO",
+"away": "CLUB HOQUEI SANTA PERPÈTUA",
 "hg": null,
 "ag": null
 },
 {
-"id": "match-30d31029e3c53437",
+"id": "match-dceef378129eabdc",
 "j": 14,
 "date": "2027-01-10",
-"time": "17:15",
+"time": "13:45",
 "status": "sched",
-"home": "RIBES CP",
-"away": "CLUB PATÍ RODA-FOLGUEROLES",
+"home": "CLUB HOQUEI MOLINS DE REI",
+"away": "CLUB HOQUEI CASTELLET",
 "hg": null,
 "ag": null
 },
@@ -1335,6 +1335,17 @@
 "ag": null
 },
 {
+"id": "match-afed5ff88d64176a",
+"j": 16,
+"date": "2027-01-23",
+"time": "16:00",
+"status": "sched",
+"home": "CP MASQUEFA",
+"away": "CLUB HOQUEI MOLLERUSSA",
+"hg": null,
+"ag": null
+},
+{
 "id": "match-fb4e00ab37de92e0",
 "j": 16,
 "date": "2027-01-23",
@@ -1408,17 +1419,6 @@
 "status": "sched",
 "home": "CLUB PATI TORRELLES",
 "away": "VICIO PHC SANT CUGAT",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-afed5ff88d64176a",
-"j": 16,
-"date": "2027-01-24",
-"time": "17:15",
-"status": "sched",
-"home": "CP MASQUEFA",
-"away": "CLUB HOQUEI MOLLERUSSA",
 "hg": null,
 "ag": null
 },

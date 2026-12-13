@@ -1,6 +1,6 @@
 {
 "id": "prebenjami-b",
-"updated": "2026-12-12T22:49:50+00:00",
+"updated": "2026-12-13T22:24:58+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/prebenjami-plata-barcelona-2026-2027/grup/bcn-prebenjami-plata-4/results/",
 "matches": [
 {
@@ -569,51 +569,51 @@
 "j": 11,
 "date": "2026-12-12",
 "time": null,
-"status": "live",
+"status": "ft",
 "home": "CP SUBUR SITGES",
 "away": "UNIÓ ESPORTIVA D'HORTA A",
-"hg": null,
-"ag": null
+"hg": 0,
+"ag": 4
 },
 {
 "id": "match-44608e484a2a62c6",
 "j": 11,
 "date": "2026-12-12",
 "time": null,
-"status": "live",
+"status": "ft",
 "home": "HC MONTBUI",
 "away": "RIBES CP B",
-"hg": null,
-"ag": null
+"hg": 3,
+"ag": 4
 },
 {
 "id": "match-b1b486a8a8d57d66",
 "j": 11,
 "date": "2026-12-12",
 "time": null,
-"status": "live",
+"status": "ft",
 "home": "JOIERIA MONER SANT RAMON B",
 "away": "CP RIUDEBITLLES B",
-"hg": null,
-"ag": null
+"hg": 0,
+"ag": 4
 },
 {
 "id": "match-a25d147154b962ca",
 "j": 11,
 "date": "2026-12-12",
 "time": null,
-"status": "live",
+"status": "ft",
 "home": "VICIO PHC SANT CUGAT D",
 "away": "CLUB HOQUEI PRAT",
-"hg": null,
-"ag": null
+"hg": 3,
+"ag": 3
 },
 {
 "id": "match-0e45f8bfe60013df",
 "j": 11,
 "date": "2026-12-13",
-"time": "11:15",
-"status": "sched",
+"time": null,
+"status": "live",
 "home": "HF SANT JOSEP SANT SADURNÍ D",
 "away": "CP VILANOVA A",
 "hg": null,
@@ -675,6 +675,17 @@
 "ag": null
 },
 {
+"id": "match-0ac89b3eee45f1dd",
+"j": 13,
+"date": "2027-01-09",
+"time": "10:00",
+"status": "sched",
+"home": "CP SUBUR SITGES",
+"away": "INNOAESTHETICS HC SANT JUST A",
+"hg": null,
+"ag": null
+},
+{
 "id": "match-71d28c0d5bbec7dd",
 "j": 13,
 "date": "2027-01-09",
@@ -689,7 +700,7 @@
 "id": "match-c697c1dc361a47ea",
 "j": 13,
 "date": "2027-01-09",
-"time": "11:00",
+"time": "11:15",
 "status": "sched",
 "home": "JOIERIA MONER SANT RAMON B",
 "away": "RIBES CP B",
@@ -704,17 +715,6 @@
 "status": "sched",
 "home": "CP CORBERA",
 "away": "CP VILANOVA A",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-0ac89b3eee45f1dd",
-"j": 13,
-"date": "2027-01-09",
-"time": "16:00",
-"status": "sched",
-"home": "CP SUBUR SITGES",
-"away": "INNOAESTHETICS HC SANT JUST A",
 "hg": null,
 "ag": null
 },
