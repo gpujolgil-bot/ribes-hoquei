@@ -1,6 +1,6 @@
 {
 "id": "tercera-a",
-"updated": "2026-12-13T22:25:05+00:00",
+"updated": "2026-12-14T09:48:59+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/tercera-catalana-masculina-2026-2027/grup/3a-catalana-grup-b/results/",
 "matches": [
 {
@@ -1016,22 +1016,11 @@
 "ag": 2
 },
 {
-"id": "match-a2c76a3ec4fcbba8",
-"j": 12,
-"date": "2026-12-13",
-"time": null,
-"status": "live",
-"home": "CH JUNEDA A",
-"away": "CLUB PATI CUBELLES",
-"hg": null,
-"ag": null
-},
-{
 "id": "match-92ce6254c22c114e",
 "j": 12,
 "date": "2026-12-13",
-"time": null,
-"status": "live",
+"time": "13:30",
+"status": "sched",
 "home": "CLUB PATÍ MONJOS A",
 "away": "CAMBRILS CH",
 "hg": null,
@@ -1041,8 +1030,8 @@
 "id": "match-20df4ac053a62e02",
 "j": 12,
 "date": "2026-12-13",
-"time": null,
-"status": "live",
+"time": "15:00",
+"status": "sched",
 "home": "CP MANRESA",
 "away": "JOIERIA MONER SANT RAMON A",
 "hg": null,
@@ -1052,10 +1041,21 @@
 "id": "match-0f566951b2556340",
 "j": 12,
 "date": "2026-12-13",
-"time": null,
-"status": "live",
+"time": "16:30",
+"status": "sched",
 "home": "CP RIUDOMS",
 "away": "TRANSLOP ALCAÑIZ CLUB PATIN",
+"hg": null,
+"ag": null
+},
+{
+"id": "match-a2c76a3ec4fcbba8",
+"j": 12,
+"date": "2026-12-13",
+"time": "17:00",
+"status": "sched",
+"home": "CH JUNEDA A",
+"away": "CLUB PATI CUBELLES",
 "hg": null,
 "ag": null
 },
@@ -1063,8 +1063,8 @@
 "id": "match-38fafb665c3a34c0",
 "j": 12,
 "date": "2026-12-13",
-"time": null,
-"status": "live",
+"time": "18:45",
+"status": "sched",
 "home": "RIBES CP A A",
 "away": "HOQUEI CASAL ESPLUGA",
 "hg": null,

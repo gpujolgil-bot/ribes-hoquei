@@ -1,6 +1,6 @@
 {
 "id": "fem13",
-"updated": "2026-12-13T22:25:04+00:00",
+"updated": "2026-12-14T09:48:58+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/fem-13-plata-2026-2027/results/",
 "matches": [
 {
@@ -1038,11 +1038,22 @@
 "ag": 0
 },
 {
+"id": "match-faefd9cf805f0737",
+"j": 12,
+"date": "2026-12-13",
+"time": "11:15",
+"status": "sched",
+"home": "CP CONGRÉS",
+"away": "FITONATUR IGUALADA FEMENÍ HCP",
+"hg": null,
+"ag": null
+},
+{
 "id": "match-0a58596a8fcee924",
 "j": 12,
 "date": "2026-12-13",
-"time": null,
-"status": "live",
+"time": "12:30",
+"status": "sched",
 "home": "CLUB HOQUEI MOLINS DE REI",
 "away": "HCSENTMENAT",
 "hg": null,
@@ -1052,21 +1063,10 @@
 "id": "match-622a6da9f79f8398",
 "j": 12,
 "date": "2026-12-13",
-"time": null,
-"status": "live",
+"time": "15:45",
+"status": "sched",
 "home": "CLUB PATI TORRELLES",
 "away": "CLUB PATÍ RODA-FOLGUEROLES",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-faefd9cf805f0737",
-"j": 12,
-"date": "2026-12-13",
-"time": null,
-"status": "live",
-"home": "CP CONGRÉS",
-"away": "FITONATUR IGUALADA FEMENÍ HCP",
 "hg": null,
 "ag": null
 },

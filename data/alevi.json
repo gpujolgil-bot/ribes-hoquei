@@ -1,6 +1,6 @@
 {
 "id": "alevi",
-"updated": "2026-12-13T22:25:02+00:00",
+"updated": "2026-12-14T09:48:56+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/alevi-plata-2026-2027/grup/alevi-plata-2/results/",
 "matches": [
 {
@@ -697,11 +697,22 @@
 "ag": 7
 },
 {
+"id": "match-e6efd924260d89f8",
+"j": 11,
+"date": "2026-12-13",
+"time": "12:30",
+"status": "sched",
+"home": "CLUB PATÍ VILAFRANCA AKO B B",
+"away": "CHP MCDONALD'S AMPOSTA B",
+"hg": null,
+"ag": null
+},
+{
 "id": "match-33a0962f40be1db6",
 "j": 11,
 "date": "2026-12-13",
-"time": null,
-"status": "live",
+"time": "14:00",
+"status": "sched",
 "home": "CLUB HOQUEI VILA-SECA C",
 "away": "CLUB PATI CALAFELL D",
 "hg": null,
@@ -711,21 +722,10 @@
 "id": "match-61ff0ab0ebaa506e",
 "j": 11,
 "date": "2026-12-13",
-"time": null,
-"status": "live",
+"time": "15:45",
+"status": "sched",
 "home": "CLUB PATI CUBELLES B B",
 "away": "HCPIERA B",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-e6efd924260d89f8",
-"j": 11,
-"date": "2026-12-13",
-"time": null,
-"status": "live",
-"home": "CLUB PATÍ VILAFRANCA AKO B B",
-"away": "CHP MCDONALD'S AMPOSTA B",
 "hg": null,
 "ag": null
 },
