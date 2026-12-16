@@ -1,6 +1,6 @@
 {
 "id": "prebenjami-b",
-"updated": "2026-12-14T09:48:54+00:00",
+"updated": "2026-12-16T02:21:48+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/prebenjami-plata-barcelona-2026-2027/grup/bcn-prebenjami-plata-4/results/",
 "matches": [
 {
@@ -612,12 +612,12 @@
 "id": "match-0e45f8bfe60013df",
 "j": 11,
 "date": "2026-12-13",
-"time": "11:15",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "HF SANT JOSEP SANT SADURNÍ D",
 "away": "CP VILANOVA A",
-"hg": null,
-"ag": null
+"hg": 0,
+"ag": 4
 },
 {
 "id": "match-55b29d932e1164b3",
@@ -675,6 +675,17 @@
 "ag": null
 },
 {
+"id": "match-71d28c0d5bbec7dd",
+"j": 13,
+"date": "2027-01-09",
+"time": "09:30",
+"status": "sched",
+"home": "VICIO PHC SANT CUGAT D",
+"away": "CP RIUDEBITLLES B",
+"hg": null,
+"ag": null
+},
+{
 "id": "match-0ac89b3eee45f1dd",
 "j": 13,
 "date": "2027-01-09",
@@ -682,17 +693,6 @@
 "status": "sched",
 "home": "CP SUBUR SITGES",
 "away": "INNOAESTHETICS HC SANT JUST A",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-71d28c0d5bbec7dd",
-"j": 13,
-"date": "2027-01-09",
-"time": "10:00",
-"status": "sched",
-"home": "VICIO PHC SANT CUGAT D",
-"away": "CP RIUDEBITLLES B",
 "hg": null,
 "ag": null
 },
@@ -818,6 +818,17 @@
 "ag": null
 },
 {
+"id": "match-6a381357de38ffb3",
+"j": 15,
+"date": "2027-01-23",
+"time": "12:30",
+"status": "sched",
+"home": "CP CORBERA",
+"away": "UNIÓ ESPORTIVA D'HORTA A",
+"hg": null,
+"ag": null
+},
+{
 "id": "match-561674043edcd845",
 "j": 15,
 "date": "2027-01-23",
@@ -847,17 +858,6 @@
 "status": "sched",
 "home": "CLUB HOQUEI PRAT",
 "away": "CP VILANOVA A",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-6a381357de38ffb3",
-"j": 15,
-"date": "2027-01-24",
-"time": "10:00",
-"status": "sched",
-"home": "CP CORBERA",
-"away": "UNIÓ ESPORTIVA D'HORTA A",
 "hg": null,
 "ag": null
 }

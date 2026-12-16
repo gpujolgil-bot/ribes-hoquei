@@ -1,6 +1,6 @@
 {
 "id": "infantil",
-"updated": "2026-12-14T09:48:57+00:00",
+"updated": "2026-12-16T02:21:51+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/infantil-plata-2026-2027/grup/infantil-plata-6/results/",
 "matches": [
 {
@@ -832,34 +832,34 @@
 "id": "match-c57a0f6810bb9c14",
 "j": 11,
 "date": "2026-12-13",
-"time": "12:30",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "CAMBRILS CH",
 "away": "PONS LLEIDA C",
-"hg": null,
-"ag": null
+"hg": 2,
+"ag": 5
 },
 {
 "id": "match-509d84f551c598ce",
 "j": 11,
 "date": "2026-12-13",
-"time": "17:00",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "CLUB PATI CUBELLES B B",
 "away": "CLUB HOQUEI MONTBLANC",
-"hg": null,
-"ag": null
+"hg": 1,
+"ag": 12
 },
 {
 "id": "match-3b2fee1340e9f525",
 "j": 11,
 "date": "2026-12-13",
-"time": "17:30",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "HOQUEI CLUB ALPICAT D",
 "away": "CLUB HOQUEI MOLLERUSSA A",
-"hg": null,
-"ag": null
+"hg": 0,
+"ag": 11
 },
 {
 "id": "match-2c881bc4b008d46f",

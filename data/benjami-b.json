@@ -1,6 +1,6 @@
 {
 "id": "benjami-b",
-"updated": "2026-12-14T09:48:56+00:00",
+"updated": "2026-12-16T02:21:50+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/benjami-plata-barcelona-2026-2027/grup/bcn-benjami-plata-5/results/",
 "matches": [
 {
@@ -587,35 +587,35 @@
 "ag": 4
 },
 {
-"id": "match-cb7f9ca333d02f92",
-"j": 11,
-"date": "2026-12-13",
-"time": "00:00",
-"status": "sched",
-"home": "CP CORBERA B",
-"away": "CP VILANOVA A",
-"hg": null,
-"ag": null
-},
-{
 "id": "match-86a2c587aa496f5b",
 "j": 11,
 "date": "2026-12-13",
-"time": "10:00",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "CLUB PATI CUBELLES A A",
 "away": "CAPELLADES",
-"hg": null,
-"ag": null
+"hg": 1,
+"ag": 1
 },
 {
 "id": "match-7e931e9f6aa5bd0a",
 "j": 11,
 "date": "2026-12-13",
-"time": "12:45",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "RIBES CP B B",
 "away": "CHP MARTORELL",
+"hg": 6,
+"ag": 3
+},
+{
+"id": "match-cb7f9ca333d02f92",
+"j": 11,
+"date": "2027-01-17",
+"time": "13:45",
+"status": "sched",
+"home": "CP CORBERA B",
+"away": "CP VILANOVA A",
 "hg": null,
 "ag": null
 },
@@ -818,6 +818,17 @@
 "ag": null
 },
 {
+"id": "match-a78e693b83ac8705",
+"j": 15,
+"date": "2027-01-23",
+"time": "13:45",
+"status": "sched",
+"home": "CP CORBERA B",
+"away": "HC MONTBUI",
+"hg": null,
+"ag": null
+},
+{
 "id": "match-630a7c45991c31e9",
 "j": 15,
 "date": "2027-01-23",
@@ -847,17 +858,6 @@
 "status": "sched",
 "home": "CP MASQUEFA B",
 "away": "CLUB PATI TORRELLES",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-a78e693b83ac8705",
-"j": 15,
-"date": "2027-01-24",
-"time": "10:00",
-"status": "sched",
-"home": "CP CORBERA B",
-"away": "HC MONTBUI",
 "hg": null,
 "ag": null
 }

@@ -1,6 +1,6 @@
 {
 "id": "prebenjami-a",
-"updated": "2026-12-14T09:48:53+00:00",
+"updated": "2026-12-16T02:21:47+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/prebenjami-plata-barcelona-2026-2027/grup/bcn-prebenjami-plata-2/results/",
 "matches": [
 {
@@ -689,45 +689,45 @@
 "id": "match-5e52c46d3fb6cfc0",
 "j": 11,
 "date": "2026-12-13",
-"time": "09:30",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "CLUB HOQUEI ARENYS DE MAR A",
 "away": "CH MATARÓ B",
-"hg": null,
-"ag": null
+"hg": 4,
+"ag": 1
 },
 {
 "id": "match-bb258c9750527b2d",
 "j": 11,
 "date": "2026-12-13",
-"time": "10:00",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "CP MASQUEFA",
 "away": "RIBES CP A",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-7e5624d41047ac87",
-"j": 11,
-"date": "2026-12-13",
-"time": "11:15",
-"status": "sched",
-"home": "ROTOTANK BIGUES I RIELLS A",
-"away": "AUTO VIGATANA PATÍ VIC A",
-"hg": null,
-"ag": null
+"hg": 0,
+"ag": 4
 },
 {
 "id": "match-02d3b08f6963967d",
 "j": 11,
 "date": "2026-12-13",
-"time": "13:45",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "HF SANT JOSEP SANT SADURNÍ C",
 "away": "HOQUEI CLUB CASTELLAR A",
-"hg": null,
-"ag": null
+"hg": 2,
+"ag": 4
+},
+{
+"id": "match-7e5624d41047ac87",
+"j": 11,
+"date": "2026-12-13",
+"time": null,
+"status": "ft",
+"home": "ROTOTANK BIGUES I RIELLS A",
+"away": "AUTO VIGATANA PATÍ VIC A",
+"hg": 2,
+"ag": 3
 },
 {
 "id": "match-e8ea5d7a3c657b1f",

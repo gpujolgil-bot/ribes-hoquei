@@ -1,6 +1,6 @@
 {
 "id": "benjami-a",
-"updated": "2026-12-14T09:48:55+00:00",
+"updated": "2026-12-16T02:21:49+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/benjami-or-barcelona-2026-2027/grup/bcn-benjami-or-5/results/",
 "matches": [
 {
@@ -345,26 +345,26 @@
 "ag": 2
 },
 {
-"id": "match-59dcf96dca1b3c78",
-"j": 11,
-"date": "2026-12-13",
-"time": "11:30",
-"status": "sched",
-"home": "RIBES CP A A",
-"away": "SANT CELONI",
-"hg": null,
-"ag": null
-},
-{
 "id": "match-c9519a10cdd7e390",
 "j": 11,
 "date": "2026-12-13",
-"time": "12:30",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "CLUB PATÍ VOLTREGÀ B",
 "away": "VICIO PHC SANT CUGAT C",
-"hg": null,
-"ag": null
+"hg": 3,
+"ag": 2
+},
+{
+"id": "match-59dcf96dca1b3c78",
+"j": 11,
+"date": "2026-12-13",
+"time": null,
+"status": "ft",
+"home": "RIBES CP A A",
+"away": "SANT CELONI",
+"hg": 4,
+"ag": 2
 },
 {
 "id": "match-c9b97f9d3829837e",
