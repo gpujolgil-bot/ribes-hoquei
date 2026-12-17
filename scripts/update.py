@@ -5,6 +5,9 @@ i escriu un data/<equip>.json per a cada un.
 Només fa servir la biblioteca estàndard de Python. Si la pàgina d'un grup canvia
 d'estructura o retorna menys partits dels esperats, aquell fitxer no es toca i la
 web continua mostrant les últimes dades bones.
+
+De vegades hoquei.info respon amb una pàgina sense partits: els grups que fallen
+es tornen a provar al cap d'una estona abans de donar l'actualització per fallida.
 """
 import datetime as dt
 import html
@@ -12,12 +15,14 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.request
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 CONFIG = json.load(open(os.path.join(ROOT, "teams.json"), encoding="utf-8"))
 SEASON_START_YEAR = CONFIG["seasonStartYear"]
 DATA_DIR = os.path.join(ROOT, "data")
+RETRY_WAITS = (60, 180)  # segons d'espera abans del segon i del tercer intent
 
 MONTHS = {"set": 9, "oct": 10, "nov": 11, "des": 12, "gen": 1, "feb": 2, "febr": 2,
           "mar": 3, "març": 3, "abr": 4, "mai": 5, "maig": 5, "jun": 6, "juny": 6,
@@ -94,6 +99,14 @@ def fetch(url):
         return r.read().decode("utf-8", "replace")
 
 
+def describe(text):
+    """Resum d'una pàgina que no s'ha pogut llegir, per saber què ha respost la web."""
+    title = re.search(r"<title[^>]*>(.*?)</title>", text, re.S | re.I)
+    body = re.sub(r"<(script|style)\b.*?</\1>", " ", text, flags=re.S | re.I)
+    return (f"{len(text)} caràcters, títol: {clean(title.group(1))[:100] if title else '-'!r}, "
+            f"text: {clean(body)[:200]!r}")
+
+
 def update_team(team, text=None):
     out = os.path.join(DATA_DIR, team["id"] + ".json")
     old = None
@@ -102,11 +115,14 @@ def update_team(team, text=None):
             old = json.load(open(out, encoding="utf-8"))
         except ValueError:
             old = None
-    matches = parse(text if text is not None else fetch(team["url"]))
+    if text is None:
+        text = fetch(team["url"])
+    matches = parse(text)
     names = {m["home"] for m in matches} | {m["away"] for m in matches}
     floor = max(6, int(0.8 * len(old["matches"]))) if old else 6
     if len(matches) < floor or team["ribes"] not in names:
-        raise ValueError(f"{len(matches)} partits, equip trobat: {team['ribes'] in names}")
+        raise ValueError(f"{len(matches)} partits, equip trobat: {team['ribes'] in names}"
+                         f" ({describe(text)})")
     if old and old.get("matches") == matches:
         return "sense canvis"
     data = {
@@ -125,16 +141,24 @@ def update_team(team, text=None):
 def main():
     os.makedirs(DATA_DIR, exist_ok=True)
     only = set(sys.argv[1:])
-    errors = 0
-    for team in CONFIG["teams"]:
-        if only and team["id"] not in only:
-            continue
-        try:
-            print(f"{team['id']}: {update_team(team)}")
-        except Exception as e:  # un grup que falla no ha d'aturar la resta
-            errors += 1
-            print(f"{team['id']}: ERROR {e}", file=sys.stderr)
-    if errors and errors == len(only or CONFIG["teams"]):
+    teams = [t for t in CONFIG["teams"] if not only or t["id"] in only]
+    pending = teams
+    for wait in (0,) + RETRY_WAITS:
+        if wait:
+            print(f"Torno a provar {len(pending)} grups d'aquí a {wait} s", flush=True)
+            time.sleep(wait)
+        failed = []
+        for team in pending:
+            try:
+                print(f"{team['id']}: {update_team(team)}", flush=True)
+            except Exception as e:  # un grup que falla no ha d'aturar la resta
+                failed.append(team)
+                print(f"{team['id']}: ERROR {e}", file=sys.stderr, flush=True)
+        pending = failed
+        if not pending:
+            return
+    print(f"::warning::Grups sense actualitzar: {', '.join(t['id'] for t in pending)}")
+    if len(pending) == len(teams):
         sys.exit(1)
 
 
