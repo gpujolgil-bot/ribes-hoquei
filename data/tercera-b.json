@@ -1,6 +1,6 @@
 {
 "id": "tercera-b",
-"updated": "2026-12-16T02:21:54+00:00",
+"updated": "2026-12-17T01:25:34+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/tercera-catalana-masculina-2026-2027/grup/3a-catalana-grup-e/results/",
 "matches": [
 {
@@ -818,17 +818,6 @@
 "ag": null
 },
 {
-"id": "match-511267352c532a5e",
-"j": 13,
-"date": "2027-01-16",
-"time": "16:00",
-"status": "sched",
-"home": "HOQUEI CLUB CASTELLAR",
-"away": "CE NOIA FREIXENET",
-"hg": null,
-"ag": null
-},
-{
 "id": "match-8614aa873184bbfb",
 "j": 13,
 "date": "2027-01-16",
@@ -847,6 +836,17 @@
 "status": "sched",
 "home": "CLUB PATÍ MONJOS B",
 "away": "CP MASQUEFA",
+"hg": null,
+"ag": null
+},
+{
+"id": "match-511267352c532a5e",
+"j": 13,
+"date": "2027-01-17",
+"time": "12:45",
+"status": "sched",
+"home": "HOQUEI CLUB CASTELLAR",
+"away": "CE NOIA FREIXENET",
 "hg": null,
 "ag": null
 },
