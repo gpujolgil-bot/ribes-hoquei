@@ -1,6 +1,6 @@
 {
 "id": "prebenjami-a",
-"updated": "2026-12-16T02:21:47+00:00",
+"updated": "2026-12-18T12:49:23+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/prebenjami-plata-barcelona-2026-2027/grup/bcn-prebenjami-plata-2/results/",
 "matches": [
 {
@@ -887,7 +887,7 @@
 "id": "match-54a8ce70ddab3899",
 "j": 14,
 "date": "2027-01-16",
-"time": "10:00",
+"time": "11:30",
 "status": "sched",
 "home": "MOLLET HC A",
 "away": "ROTOTANK BIGUES I RIELLS A",
@@ -906,21 +906,10 @@
 "ag": null
 },
 {
-"id": "match-c5fca75de31b2ab6",
-"j": 14,
-"date": "2027-01-16",
-"time": "15:00",
-"status": "sched",
-"home": "AUTO VIGATANA PATÍ VIC A",
-"away": "RIBES CP A",
-"hg": null,
-"ag": null
-},
-{
 "id": "match-1b6b8c303aded3c7",
 "j": 14,
 "date": "2027-01-16",
-"time": "16:00",
+"time": "15:00",
 "status": "sched",
 "home": "HOQUEI CLUB CASTELLAR A",
 "away": "CLUB HOQUEI ARENYS DE MAR A",
@@ -935,6 +924,17 @@
 "status": "sched",
 "home": "CLUB PATÍ VILAFRANCA AKO C",
 "away": "CLUB PATÍ VOLTREGÀ C",
+"hg": null,
+"ag": null
+},
+{
+"id": "match-c5fca75de31b2ab6",
+"j": 14,
+"date": "2027-01-17",
+"time": "10:30",
+"status": "sched",
+"home": "AUTO VIGATANA PATÍ VIC A",
+"away": "RIBES CP A",
 "hg": null,
 "ag": null
 },

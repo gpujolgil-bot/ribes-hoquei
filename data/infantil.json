@@ -1,6 +1,6 @@
 {
 "id": "infantil",
-"updated": "2026-12-16T02:21:51+00:00",
+"updated": "2026-12-18T12:49:27+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/infantil-plata-2026-2027/grup/infantil-plata-6/results/",
 "matches": [
 {
@@ -983,6 +983,17 @@
 "ag": null
 },
 {
+"id": "match-c0f6b488a58df9ee",
+"j": 13,
+"date": "2027-01-10",
+"time": "09:15",
+"status": "sched",
+"home": "PONS LLEIDA C",
+"away": "RIBES CP",
+"hg": null,
+"ag": null
+},
+{
 "id": "match-87cc19aa1a3f749c",
 "j": 13,
 "date": "2027-01-10",
@@ -990,17 +1001,6 @@
 "status": "sched",
 "home": "CE NOIA FREIXENET C",
 "away": "CLUB HOQUEI VILA-SECA B",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-c0f6b488a58df9ee",
-"j": 13,
-"date": "2027-01-10",
-"time": "13:45",
-"status": "sched",
-"home": "PONS LLEIDA C",
-"away": "RIBES CP",
 "hg": null,
 "ag": null
 },

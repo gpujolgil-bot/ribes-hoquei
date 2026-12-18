@@ -1,6 +1,6 @@
 {
 "id": "fem13",
-"updated": "2026-12-16T02:21:52+00:00",
+"updated": "2026-12-18T12:49:28+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/fem-13-plata-2026-2027/results/",
 "matches": [
 {
@@ -1085,7 +1085,7 @@
 "id": "match-ec678c465ea8fe03",
 "j": 13,
 "date": "2026-12-19",
-"time": "15:00",
+"time": "15:30",
 "status": "sched",
 "home": "FITONATUR IGUALADA FEMENÍ HCP",
 "away": "CH MATARÓ",
@@ -1137,6 +1137,17 @@
 "ag": null
 },
 {
+"id": "match-9b483584e86506fa",
+"j": 13,
+"date": "2026-12-20",
+"time": "16:30",
+"status": "sched",
+"home": "CP CALDES",
+"away": "CP MASQUEFA",
+"hg": null,
+"ag": null
+},
+{
 "id": "match-88e0ef6888b46208",
 "j": 13,
 "date": "2026-12-20",
@@ -1144,17 +1155,6 @@
 "status": "sched",
 "home": "CP RIUDOMS",
 "away": "CLUB PATI VILAFRANCA AKO",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-9b483584e86506fa",
-"j": 13,
-"date": "2026-12-20",
-"time": "17:00",
-"status": "sched",
-"home": "CP CALDES",
-"away": "CP MASQUEFA",
 "hg": null,
 "ag": null
 },
@@ -1250,7 +1250,7 @@
 "id": "match-a9f8fb205d904716",
 "j": 15,
 "date": "2027-01-16",
-"time": "12:30",
+"time": "16:30",
 "status": "sched",
 "home": "CLUB HOQUEI CASTELLET",
 "away": "RIBES CP",
