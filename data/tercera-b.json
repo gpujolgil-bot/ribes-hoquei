@@ -1,6 +1,6 @@
 {
 "id": "tercera-b",
-"updated": "2026-12-17T01:25:34+00:00",
+"updated": "2026-12-19T12:51:37+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/tercera-catalana-masculina-2026-2027/grup/3a-catalana-grup-e/results/",
 "matches": [
 {
@@ -678,19 +678,19 @@
 "id": "match-5c033f244ae79750",
 "j": 11,
 "date": "2026-12-18",
-"time": "20:45",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "HC VALLS",
 "away": "IGUALADA HC B",
-"hg": null,
-"ag": null
+"hg": 6,
+"ag": 8
 },
 {
 "id": "match-e37e44a3bcd9b4dd",
 "j": 11,
 "date": "2026-12-19",
-"time": "13:15",
-"status": "sched",
+"time": null,
+"status": "live",
 "home": "CP VILANOVA A",
 "away": "HC VILA-SANA ALPICAT",
 "hg": null,
@@ -840,6 +840,17 @@
 "ag": null
 },
 {
+"id": "match-40c0845fabb245c3",
+"j": 13,
+"date": "2027-01-17",
+"time": "12:30",
+"status": "sched",
+"home": "PONS LLEIDA A",
+"away": "JOIERIA MONER SANT RAMON B",
+"hg": null,
+"ag": null
+},
+{
 "id": "match-511267352c532a5e",
 "j": 13,
 "date": "2027-01-17",
@@ -847,17 +858,6 @@
 "status": "sched",
 "home": "HOQUEI CLUB CASTELLAR",
 "away": "CE NOIA FREIXENET",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-40c0845fabb245c3",
-"j": 13,
-"date": "2027-01-17",
-"time": "17:30",
-"status": "sched",
-"home": "PONS LLEIDA A",
-"away": "JOIERIA MONER SANT RAMON B",
 "hg": null,
 "ag": null
 },

@@ -1,6 +1,6 @@
 {
 "id": "tercera-a",
-"updated": "2026-12-18T12:49:29+00:00",
+"updated": "2026-12-19T12:51:36+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/tercera-catalana-masculina-2026-2027/grup/3a-catalana-grup-b/results/",
 "matches": [
 {
@@ -975,12 +975,12 @@
 "id": "match-27abe207214b667a",
 "j": 11,
 "date": "2026-12-18",
-"time": "21:30",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "CAMBRILS CH",
 "away": "CLUB HOQUEI CASTELLET",
-"hg": null,
-"ag": null
+"hg": 3,
+"ag": 0
 },
 {
 "id": "match-8a7153a7515d902f",
@@ -1074,12 +1074,12 @@
 "id": "match-167dab67013e9e8a",
 "j": 13,
 "date": "2026-12-18",
-"time": "21:00",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "CP RIUDOMS",
 "away": "VICIO PHC SANT CUGAT",
-"hg": null,
-"ag": null
+"hg": 2,
+"ag": 3
 },
 {
 "id": "match-6ec1175102228d80",
