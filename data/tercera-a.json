@@ -1,6 +1,6 @@
 {
 "id": "tercera-a",
-"updated": "2026-12-19T12:51:36+00:00",
+"updated": "2026-12-20T17:35:01+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/tercera-catalana-masculina-2026-2027/grup/3a-catalana-grup-b/results/",
 "matches": [
 {
@@ -1129,8 +1129,8 @@
 "id": "match-6da3e95bde173ccf",
 "j": 13,
 "date": "2026-12-20",
-"time": "11:30",
-"status": "sched",
+"time": null,
+"status": "live",
 "home": "CAMBRILS CH",
 "away": "CP MANRESA",
 "hg": null,
@@ -1140,8 +1140,8 @@
 "id": "match-fd572a6cea0f0ac8",
 "j": 13,
 "date": "2026-12-20",
-"time": "18:30",
-"status": "sched",
+"time": null,
+"status": "live",
 "home": "CLUB PATI CUBELLES",
 "away": "CLUB PATI TORRELLES A",
 "hg": null,

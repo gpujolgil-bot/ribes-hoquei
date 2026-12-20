@@ -1,6 +1,6 @@
 {
 "id": "benjami-b",
-"updated": "2026-12-19T12:51:31+00:00",
+"updated": "2026-12-20T17:34:56+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/benjami-plata-barcelona-2026-2027/grup/bcn-benjami-plata-5/results/",
 "matches": [
 {
@@ -623,8 +623,8 @@
 "id": "match-734114e5e63a3afe",
 "j": 12,
 "date": "2026-12-19",
-"time": null,
-"status": "live",
+"time": "10:30",
+"status": "sched",
 "home": "CHP MARTORELL",
 "away": "CP MASQUEFA B",
 "hg": null,
@@ -642,11 +642,22 @@
 "ag": null
 },
 {
+"id": "match-91a3da05a856b46b",
+"j": 12,
+"date": "2026-12-20",
+"time": null,
+"status": "live",
+"home": "CAPELLADES",
+"away": "RIBES CP B B",
+"hg": null,
+"ag": null
+},
+{
 "id": "match-6767ccbdbc4d6ea8",
 "j": 12,
 "date": "2026-12-20",
-"time": "10:15",
-"status": "sched",
+"time": null,
+"status": "live",
 "home": "CP VILANOVA A",
 "away": "IGUALADA HC D",
 "hg": null,
@@ -656,21 +667,10 @@
 "id": "match-85faa4a2498a5aff",
 "j": 12,
 "date": "2026-12-20",
-"time": "10:15",
-"status": "sched",
+"time": null,
+"status": "live",
 "home": "HC MONTBUI",
 "away": "CLUB PATI CUBELLES A A",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-91a3da05a856b46b",
-"j": 12,
-"date": "2026-12-20",
-"time": "12:15",
-"status": "sched",
-"home": "CAPELLADES",
-"away": "RIBES CP B B",
 "hg": null,
 "ag": null
 },
