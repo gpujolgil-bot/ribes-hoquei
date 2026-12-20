@@ -1,6 +1,6 @@
 {
 "id": "tercera-b",
-"updated": "2026-12-20T17:35:03+00:00",
+"updated": "2026-12-20T20:41:42+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/tercera-catalana-masculina-2026-2027/grup/3a-catalana-grup-e/results/",
 "matches": [
 {
@@ -708,6 +708,17 @@
 "ag": null
 },
 {
+"id": "match-6b67535387807007",
+"j": 11,
+"date": "2026-12-20",
+"time": null,
+"status": "live",
+"home": "CLUB PATÍ MONJOS B",
+"away": "CE NOIA FREIXENET",
+"hg": null,
+"ag": null
+},
+{
 "id": "match-bc6faea5e38bc339",
 "j": 11,
 "date": "2026-12-20",
@@ -726,17 +737,6 @@
 "status": "live",
 "home": "PONS LLEIDA A",
 "away": "CP MASQUEFA",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-6b67535387807007",
-"j": 11,
-"date": "2026-12-20",
-"time": "19:30",
-"status": "sched",
-"home": "CLUB PATÍ MONJOS B",
-"away": "CE NOIA FREIXENET",
 "hg": null,
 "ag": null
 },
