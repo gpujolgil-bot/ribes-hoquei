@@ -1,6 +1,6 @@
 {
 "id": "prebenjami-a",
-"updated": "2026-12-20T17:34:52+00:00",
+"updated": "2026-12-21T00:00:16+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/prebenjami-plata-barcelona-2026-2027/grup/bcn-prebenjami-plata-2/results/",
 "matches": [
 {
@@ -763,24 +763,24 @@
 "ag": null
 },
 {
-"id": "match-4eaf776eae360c73",
+"id": "match-b2edb463aaea55a3",
 "j": 12,
 "date": "2026-12-20",
-"time": null,
-"status": "live",
-"home": "AUTO VIGATANA PATÍ VIC A",
-"away": "CH RIPOLLET B",
+"time": "10:00",
+"status": "sched",
+"home": "CLUB PATÍ VILAFRANCA AKO C",
+"away": "HF SANT JOSEP SANT SADURNÍ C",
 "hg": null,
 "ag": null
 },
 {
-"id": "match-b2edb463aaea55a3",
+"id": "match-4eaf776eae360c73",
 "j": 12,
 "date": "2026-12-20",
-"time": null,
-"status": "live",
-"home": "CLUB PATÍ VILAFRANCA AKO C",
-"away": "HF SANT JOSEP SANT SADURNÍ C",
+"time": "12:00",
+"status": "sched",
+"home": "AUTO VIGATANA PATÍ VIC A",
+"away": "CH RIPOLLET B",
 "hg": null,
 "ag": null
 },
@@ -788,8 +788,8 @@
 "id": "match-4957c1da7ce948ed",
 "j": 12,
 "date": "2026-12-20",
-"time": null,
-"status": "live",
+"time": "14:00",
+"status": "sched",
 "home": "MOLLET HC A",
 "away": "CLUB PATÍ VOLTREGÀ C",
 "hg": null,

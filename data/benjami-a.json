@@ -1,6 +1,6 @@
 {
 "id": "benjami-a",
-"updated": "2026-12-20T17:34:55+00:00",
+"updated": "2026-12-21T00:00:18+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/benjami-or-barcelona-2026-2027/grup/bcn-benjami-or-5/results/",
 "matches": [
 {
@@ -392,8 +392,8 @@
 "id": "match-3e00ebd43a5bbb60",
 "j": 12,
 "date": "2026-12-20",
-"time": null,
-"status": "live",
+"time": "10:30",
+"status": "sched",
 "home": "CLUB HOQUEI VILASSAR",
 "away": "RIBES CP A A",
 "hg": null,

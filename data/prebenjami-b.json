@@ -1,6 +1,6 @@
 {
 "id": "prebenjami-b",
-"updated": "2026-12-20T17:34:53+00:00",
+"updated": "2026-12-21T00:00:17+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/prebenjami-plata-barcelona-2026-2027/grup/bcn-prebenjami-plata-4/results/",
 "matches": [
 {
@@ -667,8 +667,8 @@
 "id": "match-d74a48bd492ce499",
 "j": 12,
 "date": "2026-12-20",
-"time": null,
-"status": "live",
+"time": "17:15",
+"status": "sched",
 "home": "RIBES CP B",
 "away": "HF SANT JOSEP SANT SADURNÍ D",
 "hg": null,
