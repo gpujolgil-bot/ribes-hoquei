@@ -1,6 +1,6 @@
 {
 "id": "tercera-b",
-"updated": "2026-12-21T00:00:24+00:00",
+"updated": "2026-12-21T08:15:47+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/tercera-catalana-masculina-2026-2027/grup/3a-catalana-grup-e/results/",
 "matches": [
 {
@@ -689,12 +689,12 @@
 "id": "match-e37e44a3bcd9b4dd",
 "j": 11,
 "date": "2026-12-19",
-"time": "13:15",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "CP VILANOVA A",
 "away": "HC VILA-SANA ALPICAT",
-"hg": null,
-"ag": null
+"hg": 7,
+"ag": 0
 },
 {
 "id": "match-656b15761db08648",
@@ -708,37 +708,37 @@
 "ag": null
 },
 {
+"id": "match-6b67535387807007",
+"j": 11,
+"date": "2026-12-20",
+"time": null,
+"status": "ft",
+"home": "CLUB PATÍ MONJOS B",
+"away": "CE NOIA FREIXENET",
+"hg": 2,
+"ag": 5
+},
+{
 "id": "match-bc6faea5e38bc339",
 "j": 11,
 "date": "2026-12-20",
-"time": "12:45",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "HOQUEI CLUB CASTELLAR",
 "away": "RIBES CP B B",
-"hg": null,
-"ag": null
+"hg": 2,
+"ag": 0
 },
 {
 "id": "match-010c6b0eea58b59b",
 "j": 11,
 "date": "2026-12-20",
-"time": "12:45",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "PONS LLEIDA A",
 "away": "CP MASQUEFA",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-6b67535387807007",
-"j": 11,
-"date": "2026-12-20",
-"time": "19:30",
-"status": "sched",
-"home": "CLUB PATÍ MONJOS B",
-"away": "CE NOIA FREIXENET",
-"hg": null,
-"ag": null
+"hg": 8,
+"ag": 6
 },
 {
 "id": "match-8b4a7f62599a3b1a",

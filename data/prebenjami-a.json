@@ -1,6 +1,6 @@
 {
 "id": "prebenjami-a",
-"updated": "2026-12-21T00:00:16+00:00",
+"updated": "2026-12-21T08:15:37+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/prebenjami-plata-barcelona-2026-2027/grup/bcn-prebenjami-plata-2/results/",
 "matches": [
 {
@@ -730,70 +730,70 @@
 "ag": 3
 },
 {
-"id": "match-e8ea5d7a3c657b1f",
-"j": 12,
-"date": "2026-12-19",
-"time": "10:00",
-"status": "sched",
-"home": "HOQUEI CLUB CASTELLAR A",
-"away": "CP FOLGUEROLES B",
-"hg": null,
-"ag": null
-},
-{
 "id": "match-3fb93e250609f235",
 "j": 12,
 "date": "2026-12-19",
-"time": "13:45",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "CH LES FRANQUESES B",
 "away": "CLUB HOQUEI ARENYS DE MAR A",
-"hg": null,
-"ag": null
+"hg": 1,
+"ag": 4
 },
 {
 "id": "match-5ac6fc0e566f1ca1",
 "j": 12,
 "date": "2026-12-19",
-"time": "13:45",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "CH MATARÓ B",
 "away": "ROTOTANK BIGUES I RIELLS A",
-"hg": null,
-"ag": null
+"hg": 1,
+"ag": 4
 },
 {
-"id": "match-b2edb463aaea55a3",
+"id": "match-e8ea5d7a3c657b1f",
 "j": 12,
-"date": "2026-12-20",
-"time": "10:00",
-"status": "sched",
-"home": "CLUB PATÍ VILAFRANCA AKO C",
-"away": "HF SANT JOSEP SANT SADURNÍ C",
-"hg": null,
-"ag": null
+"date": "2026-12-19",
+"time": null,
+"status": "ft",
+"home": "HOQUEI CLUB CASTELLAR A",
+"away": "CP FOLGUEROLES B",
+"hg": 2,
+"ag": 2
 },
 {
 "id": "match-4eaf776eae360c73",
 "j": 12,
 "date": "2026-12-20",
-"time": "12:00",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "AUTO VIGATANA PATÍ VIC A",
 "away": "CH RIPOLLET B",
-"hg": null,
-"ag": null
+"hg": 4,
+"ag": 0
+},
+{
+"id": "match-b2edb463aaea55a3",
+"j": 12,
+"date": "2026-12-20",
+"time": null,
+"status": "ft",
+"home": "CLUB PATÍ VILAFRANCA AKO C",
+"away": "HF SANT JOSEP SANT SADURNÍ C",
+"hg": 0,
+"ag": 4
 },
 {
 "id": "match-4957c1da7ce948ed",
 "j": 12,
 "date": "2026-12-20",
-"time": "14:00",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "MOLLET HC A",
 "away": "CLUB PATÍ VOLTREGÀ C",
-"hg": null,
-"ag": null
+"hg": 4,
+"ag": 0
 },
 {
 "id": "match-d56c426b4101239d",
@@ -906,6 +906,17 @@
 "ag": null
 },
 {
+"id": "match-4f4aa23cc062a2ce",
+"j": 14,
+"date": "2027-01-16",
+"time": "15:00",
+"status": "sched",
+"home": "CLUB PATÍ VILAFRANCA AKO C",
+"away": "CLUB PATÍ VOLTREGÀ C",
+"hg": null,
+"ag": null
+},
+{
 "id": "match-1b6b8c303aded3c7",
 "j": 14,
 "date": "2027-01-16",
@@ -913,17 +924,6 @@
 "status": "sched",
 "home": "HOQUEI CLUB CASTELLAR A",
 "away": "CLUB HOQUEI ARENYS DE MAR A",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-4f4aa23cc062a2ce",
-"j": 14,
-"date": "2027-01-17",
-"time": "10:00",
-"status": "sched",
-"home": "CLUB PATÍ VILAFRANCA AKO C",
-"away": "CLUB PATÍ VOLTREGÀ C",
 "hg": null,
 "ag": null
 },

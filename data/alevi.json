@@ -1,6 +1,6 @@
 {
 "id": "alevi",
-"updated": "2026-12-21T00:00:20+00:00",
+"updated": "2026-12-21T08:15:42+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/alevi-plata-2026-2027/grup/alevi-plata-2/results/",
 "matches": [
 {
@@ -733,67 +733,67 @@
 "id": "match-dad3630fdf3eeeff",
 "j": 12,
 "date": "2026-12-19",
-"time": "11:15",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "CP RIUDEBITLLES B",
 "away": "CLUB HOQUEI CASTELLET",
-"hg": null,
-"ag": null
+"hg": 9,
+"ag": 1
 },
 {
 "id": "match-a8bc2bb1f036d97f",
 "j": 12,
 "date": "2026-12-19",
-"time": "11:15",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "HCPIERA B",
 "away": "CLUB HOQUEI VILA-SECA C",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-78ce06e935500c88",
-"j": 12,
-"date": "2026-12-20",
-"time": "11:30",
-"status": "sched",
-"home": "CLUB PATI CALAFELL D",
-"away": "CLUB PATÍ VILAFRANCA AKO B B",
-"hg": null,
-"ag": null
+"hg": 5,
+"ag": 15
 },
 {
 "id": "match-c5c2b907d6b33313",
 "j": 12,
 "date": "2026-12-20",
-"time": "12:30",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "CHP MCDONALD'S AMPOSTA B",
 "away": "CEH OLÍMPIC REUS A",
-"hg": null,
-"ag": null
+"hg": 2,
+"ag": 6
+},
+{
+"id": "match-78ce06e935500c88",
+"j": 12,
+"date": "2026-12-20",
+"time": null,
+"status": "ft",
+"home": "CLUB PATI CALAFELL D",
+"away": "CLUB PATÍ VILAFRANCA AKO B B",
+"hg": 7,
+"ag": 2
 },
 {
 "id": "match-8c3e9bd67164ad07",
 "j": 12,
 "date": "2026-12-20",
-"time": "15:00",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "IGUALADA HC D",
 "away": "CLUB PATI CUBELLES B B",
-"hg": null,
-"ag": null
+"hg": 4,
+"ag": 3
 },
 {
 "id": "match-3346c094a18ed32e",
 "j": 12,
 "date": "2026-12-20",
-"time": "16:00",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "RIBES CP",
 "away": "CP SUBUR SITGES",
-"hg": null,
-"ag": null
+"hg": 4,
+"ag": 5
 },
 {
 "id": "match-5d2dfa3a4c3cc090",

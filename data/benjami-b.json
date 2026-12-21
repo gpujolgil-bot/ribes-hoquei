@@ -1,6 +1,6 @@
 {
 "id": "benjami-b",
-"updated": "2026-12-21T00:00:19+00:00",
+"updated": "2026-12-21T08:15:41+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/benjami-plata-barcelona-2026-2027/grup/bcn-benjami-plata-5/results/",
 "matches": [
 {
@@ -623,12 +623,12 @@
 "id": "match-734114e5e63a3afe",
 "j": 12,
 "date": "2026-12-19",
-"time": "10:30",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "CHP MARTORELL",
 "away": "CP MASQUEFA B",
-"hg": null,
-"ag": null
+"hg": 14,
+"ag": 4
 },
 {
 "id": "match-bd43a14682d5859f",
@@ -642,37 +642,37 @@
 "ag": null
 },
 {
+"id": "match-91a3da05a856b46b",
+"j": 12,
+"date": "2026-12-20",
+"time": null,
+"status": "ft",
+"home": "CAPELLADES",
+"away": "RIBES CP B B",
+"hg": 12,
+"ag": 2
+},
+{
 "id": "match-6767ccbdbc4d6ea8",
 "j": 12,
 "date": "2026-12-20",
-"time": "10:15",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "CP VILANOVA A",
 "away": "IGUALADA HC D",
-"hg": null,
-"ag": null
+"hg": 4,
+"ag": 1
 },
 {
 "id": "match-85faa4a2498a5aff",
 "j": 12,
 "date": "2026-12-20",
-"time": "10:15",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "HC MONTBUI",
 "away": "CLUB PATI CUBELLES A A",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-91a3da05a856b46b",
-"j": 12,
-"date": "2026-12-20",
-"time": "12:15",
-"status": "sched",
-"home": "CAPELLADES",
-"away": "RIBES CP B B",
-"hg": null,
-"ag": null
+"hg": 1,
+"ag": 6
 },
 {
 "id": "match-fb209adb5c75891c",
@@ -763,17 +763,6 @@
 "ag": null
 },
 {
-"id": "match-4a9c6efe32a8733e",
-"j": 14,
-"date": "2027-01-16",
-"time": "11:15",
-"status": "sched",
-"home": "CAPELLADES",
-"away": "CP CORBERA B",
-"hg": null,
-"ag": null
-},
-{
 "id": "match-138a8647838d9c85",
 "j": 14,
 "date": "2027-01-16",
@@ -792,6 +781,17 @@
 "status": "sched",
 "home": "CLUB PATÍ VILAFRANCA AKO B B",
 "away": "VICIO PHC SANT CUGAT E",
+"hg": null,
+"ag": null
+},
+{
+"id": "match-4a9c6efe32a8733e",
+"j": 14,
+"date": "2027-01-16",
+"time": "17:45",
+"status": "sched",
+"home": "CAPELLADES",
+"away": "CP CORBERA B",
 "hg": null,
 "ag": null
 },

@@ -1,6 +1,6 @@
 {
 "id": "prebenjami-b",
-"updated": "2026-12-21T00:00:17+00:00",
+"updated": "2026-12-21T08:15:38+00:00",
 "source": "https://hoquei.info/hs/fecapa/2026-2027/competicio/prebenjami-plata-barcelona-2026-2027/grup/bcn-prebenjami-plata-4/results/",
 "matches": [
 {
@@ -623,56 +623,56 @@
 "id": "match-55b29d932e1164b3",
 "j": 12,
 "date": "2026-12-19",
-"time": "10:15",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "CP MONTESQUIU",
 "away": "CP SUBUR SITGES",
-"hg": null,
-"ag": null
-},
-{
-"id": "match-dda5f7ab30737006",
-"j": 12,
-"date": "2026-12-19",
-"time": "15:00",
-"status": "sched",
-"home": "UNIÓ ESPORTIVA D'HORTA A",
-"away": "HC MONTBUI",
-"hg": null,
-"ag": null
+"hg": 4,
+"ag": 0
 },
 {
 "id": "match-01911d7b03c05287",
 "j": 12,
 "date": "2026-12-19",
-"time": "16:00",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "CP RIUDEBITLLES B",
 "away": "CP CORBERA",
-"hg": null,
-"ag": null
+"hg": 3,
+"ag": 3
 },
 {
 "id": "match-427a6eb8ac619986",
 "j": 12,
 "date": "2026-12-19",
-"time": "16:00",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "CP VILANOVA A",
 "away": "JOIERIA MONER SANT RAMON B",
-"hg": null,
-"ag": null
+"hg": 4,
+"ag": 0
+},
+{
+"id": "match-dda5f7ab30737006",
+"j": 12,
+"date": "2026-12-19",
+"time": null,
+"status": "ft",
+"home": "UNIÓ ESPORTIVA D'HORTA A",
+"away": "HC MONTBUI",
+"hg": 4,
+"ag": 0
 },
 {
 "id": "match-d74a48bd492ce499",
 "j": 12,
 "date": "2026-12-20",
-"time": "17:15",
-"status": "sched",
+"time": null,
+"status": "ft",
 "home": "RIBES CP B",
 "away": "HF SANT JOSEP SANT SADURNÍ D",
-"hg": null,
-"ag": null
+"hg": 3,
+"ag": 1
 },
 {
 "id": "match-71d28c0d5bbec7dd",
